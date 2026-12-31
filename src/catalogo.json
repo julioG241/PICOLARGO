@@ -12,7 +12,7 @@
     "productos": [
       {
         "id": "anillos-manzana",
-        "foto": "img/catalogo/anillos-manzana.webp",
+        "foto": "img/catalogo/anillos-manzana.jpg",
         "ancho": 900,
         "alto": 527,
         "nombre": {
@@ -26,7 +26,7 @@
       },
       {
         "id": "hojuela-manzana",
-        "foto": "img/catalogo/hojuela-manzana.webp",
+        "foto": "img/catalogo/hojuela-manzana.jpg",
         "ancho": 900,
         "alto": 525,
         "nombre": {
@@ -40,7 +40,7 @@
       },
       {
         "id": "cubo-manzana",
-        "foto": "img/catalogo/cubo-manzana.webp",
+        "foto": "img/catalogo/cubo-manzana.jpg",
         "ancho": 900,
         "alto": 511,
         "nombre": {
@@ -54,7 +54,7 @@
       },
       {
         "id": "manzaritos",
-        "foto": "img/catalogo/manzaritos.webp",
+        "foto": "img/catalogo/manzaritos.jpg",
         "ancho": 900,
         "alto": 630,
         "nombre": {
@@ -72,7 +72,7 @@
       },
       {
         "id": "polvo-manzana",
-        "foto": "img/catalogo/polvo-manzana.webp",
+        "foto": "img/catalogo/polvo-manzana.jpg",
         "ancho": 900,
         "alto": 655,
         "nombre": {
@@ -86,7 +86,7 @@
       },
       {
         "id": "churros-manzana",
-        "foto": "img/catalogo/churros-manzana.webp",
+        "foto": "img/catalogo/churros-manzana.jpg",
         "ancho": 900,
         "alto": 530,
         "nombre": {
@@ -113,7 +113,7 @@
     "productos": [
       {
         "id": "mango-lengueta",
-        "foto": "img/catalogo/mango-lengueta.webp",
+        "foto": "img/catalogo/mango-lengueta.jpg",
         "ancho": 900,
         "alto": 613,
         "nombre": {
@@ -127,7 +127,7 @@
       },
       {
         "id": "mango-lengueta-enchilado",
-        "foto": "img/catalogo/mango-lengueta-enchilado.webp",
+        "foto": "img/catalogo/mango-lengueta-enchilado.jpg",
         "ancho": 900,
         "alto": 582,
         "nombre": {
@@ -141,7 +141,7 @@
       },
       {
         "id": "chilimanguetas",
-        "foto": "img/catalogo/chilimanguetas.webp",
+        "foto": "img/catalogo/chilimanguetas.jpg",
         "ancho": 900,
         "alto": 674,
         "nombre": {
@@ -159,7 +159,7 @@
       },
       {
         "id": "churros-mango",
-        "foto": "img/catalogo/churros-mango.webp",
+        "foto": "img/catalogo/churros-mango.jpg",
         "ancho": 900,
         "alto": 486,
         "nombre": {
@@ -190,7 +190,7 @@
     "productos": [
       {
         "id": "fresa-entera",
-        "foto": "img/catalogo/fresa-entera.webp",
+        "foto": "img/catalogo/fresa-entera.jpg",
         "ancho": 900,
         "alto": 593,
         "nombre": {
@@ -204,7 +204,7 @@
       },
       {
         "id": "fresa-enchilada",
-        "foto": "img/catalogo/fresa-enchilada.webp",
+        "foto": "img/catalogo/fresa-enchilada.jpg",
         "ancho": 900,
         "alto": 553,
         "nombre": {
@@ -218,7 +218,7 @@
       },
       {
         "id": "chilifresa",
-        "foto": "img/catalogo/chilifresa.webp",
+        "foto": "img/catalogo/chilifresa.jpg",
         "ancho": 636,
         "alto": 760,
         "nombre": {
@@ -249,7 +249,7 @@
     "productos": [
       {
         "id": "pina-cubo",
-        "foto": "img/catalogo/pina-cubo.webp",
+        "foto": "img/catalogo/pina-cubo.jpg",
         "ancho": 900,
         "alto": 560,
         "nombre": {
@@ -263,7 +263,7 @@
       },
       {
         "id": "pina-enchilada",
-        "foto": "img/catalogo/pina-enchilada.webp",
+        "foto": "img/catalogo/pina-enchilada.jpg",
         "ancho": 900,
         "alto": 524,
         "nombre": {
@@ -277,7 +277,7 @@
       },
       {
         "id": "picopina",
-        "foto": "img/catalogo/picopina.webp",
+        "foto": "img/catalogo/picopina.jpg",
         "ancho": 635,
         "alto": 760,
         "nombre": {
@@ -308,7 +308,7 @@
     "productos": [
       {
         "id": "fruta-mixta",
-        "foto": "img/catalogo/fruta-mixta.webp",
+        "foto": "img/catalogo/fruta-mixta.jpg",
         "ancho": 900,
         "alto": 546,
         "nombre": {
@@ -326,7 +326,7 @@
       },
       {
         "id": "fruti-mix",
-        "foto": "img/catalogo/fruti-mix.webp",
+        "foto": "img/catalogo/fruti-mix.jpg",
         "ancho": 900,
         "alto": 560,
         "nombre": {
@@ -344,7 +344,7 @@
       },
       {
         "id": "fruti-mix-individual",
-        "foto": "img/catalogo/fruti-mix-individual.webp",
+        "foto": "img/catalogo/fruti-mix-individual.jpg",
         "ancho": 900,
         "alto": 530,
         "nombre": {
@@ -362,7 +362,7 @@
       },
       {
         "id": "fruti-mix-cacahuate",
-        "foto": "img/catalogo/fruti-mix-cacahuate.webp",
+        "foto": "img/catalogo/fruti-mix-cacahuate.jpg",
         "ancho": 900,
         "alto": 598,
         "nombre": {
@@ -380,7 +380,7 @@
       },
       {
         "id": "fruti-mix-light",
-        "foto": "img/catalogo/fruti-mix-light.webp",
+        "foto": "img/catalogo/fruti-mix-light.jpg",
         "ancho": 900,
         "alto": 587,
         "nombre": {
@@ -411,7 +411,7 @@
     "productos": [
       {
         "id": "chile-chipotle",
-        "foto": "img/catalogo/chile-chipotle.webp",
+        "foto": "img/catalogo/chile-chipotle.jpg",
         "ancho": 900,
         "alto": 702,
         "nombre": {
@@ -425,7 +425,7 @@
       },
       {
         "id": "jalapeno-rojo",
-        "foto": "img/catalogo/jalapeno-rojo.webp",
+        "foto": "img/catalogo/jalapeno-rojo.jpg",
         "ancho": 900,
         "alto": 682,
         "nombre": {
@@ -439,7 +439,7 @@
       },
       {
         "id": "jalapeno-rojo-cortado",
-        "foto": "img/catalogo/jalapeno-rojo-cortado.webp",
+        "foto": "img/catalogo/jalapeno-rojo-cortado.jpg",
         "ancho": 900,
         "alto": 650,
         "nombre": {
@@ -453,7 +453,7 @@
       },
       {
         "id": "polvo-jalapeno",
-        "foto": "img/catalogo/polvo-jalapeno.webp",
+        "foto": "img/catalogo/polvo-jalapeno.jpg",
         "ancho": 900,
         "alto": 693,
         "nombre": {
@@ -480,7 +480,7 @@
     "productos": [
       {
         "id": "arreglo-picolargo",
-        "foto": "img/catalogo/arreglo-picolargo.webp",
+        "foto": "img/catalogo/arreglo-picolargo.jpg",
         "ancho": 900,
         "alto": 586,
         "nombre": {
@@ -498,7 +498,7 @@
       },
       {
         "id": "arreglo-paquime",
-        "foto": "img/catalogo/arreglo-paquime.webp",
+        "foto": "img/catalogo/arreglo-paquime.jpg",
         "ancho": 900,
         "alto": 651,
         "nombre": {
@@ -516,7 +516,7 @@
       },
       {
         "id": "arreglo-makawi",
-        "foto": "img/catalogo/arreglo-makawi.webp",
+        "foto": "img/catalogo/arreglo-makawi.jpg",
         "ancho": 900,
         "alto": 649,
         "nombre": {
@@ -534,7 +534,7 @@
       },
       {
         "id": "arreglo-guachochi",
-        "foto": "img/catalogo/arreglo-guachochi.webp",
+        "foto": "img/catalogo/arreglo-guachochi.jpg",
         "ancho": 900,
         "alto": 573,
         "nombre": {
@@ -552,7 +552,7 @@
       },
       {
         "id": "arreglo-papigochi",
-        "foto": "img/catalogo/arreglo-papigochi.webp",
+        "foto": "img/catalogo/arreglo-papigochi.jpg",
         "ancho": 900,
         "alto": 592,
         "nombre": {
@@ -570,7 +570,7 @@
       },
       {
         "id": "arreglo-tonachi",
-        "foto": "img/catalogo/arreglo-tonachi.webp",
+        "foto": "img/catalogo/arreglo-tonachi.jpg",
         "ancho": 900,
         "alto": 552,
         "nombre": {
@@ -588,7 +588,7 @@
       },
       {
         "id": "arreglo-makawi-enchilado",
-        "foto": "img/catalogo/arreglo-makawi-enchilado.webp",
+        "foto": "img/catalogo/arreglo-makawi-enchilado.jpg",
         "ancho": 830,
         "alto": 760,
         "nombre": {
@@ -606,7 +606,7 @@
       },
       {
         "id": "arreglo-napawika-enchilado",
-        "foto": "img/catalogo/arreglo-napawika-enchilado.webp",
+        "foto": "img/catalogo/arreglo-napawika-enchilado.jpg",
         "ancho": 900,
         "alto": 680,
         "nombre": {
@@ -624,7 +624,7 @@
       },
       {
         "id": "arreglo-napawika",
-        "foto": "img/catalogo/arreglo-napawika.webp",
+        "foto": "img/catalogo/arreglo-napawika.jpg",
         "ancho": 900,
         "alto": 747,
         "nombre": {
@@ -659,7 +659,7 @@
     "productos": [
       {
         "id": "vinagre-manzana",
-        "foto": "img/catalogo/vinagre-manzana.webp",
+        "foto": "img/catalogo/vinagre-manzana.jpg",
         "ancho": 186,
         "alto": 760,
         "nombre": {
