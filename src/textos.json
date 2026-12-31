@@ -4,7 +4,9 @@
     "email": "info@picolargo.com",
     "telefono": "+526355860222",
     "telefonoVisible": "635 586 0222",
-    "claveFormulario": "b3ef60bd-ba55-4c06-aea1-d37a18807c4b"
+    "claveFormulario": "b3ef60bd-ba55-4c06-aea1-d37a18807c4b",
+    "facebook": "https://www.facebook.com/share/14t3cLxkf8/",
+    "instagram": "https://www.instagram.com/fruticolapicolargo/"
   },
   "textos": {
     "meta.title": {
@@ -16,8 +18,8 @@
       "en": "Over 40 years dehydrating apples in Ciudad Guerrero, Chihuahua, Mexico. Diced apple, chips, rings, granules and powder: bulk, bagged or made to order."
     },
     "meta.ogalt": {
-      "es": "Rodajas de manzana deshidratada",
-      "en": "Dehydrated apple slices"
+      "es": "Manzanas Golden Delicious en el árbol",
+      "en": "Golden Delicious apples on the tree"
     },
     "skip": {
       "es": "Saltar al contenido",
@@ -180,8 +182,8 @@
       "en": "We are proud to belong to this land and to share the richness of our valley with the world, with the same dedication we started with."
     },
     "story.alt": {
-      "es": "Aros de manzana deshidratada apilados, como los orejones tradicionales",
-      "en": "A stack of dehydrated apple rings, like traditional orejones"
+      "es": "Anillos de manzana deshidratada, como los orejones tradicionales",
+      "en": "Dehydrated apple rings, like traditional orejones"
     },
     "name.title": {
       "es": "¿Por qué Pico Largo?",
@@ -204,8 +206,8 @@
       "en": "First, do things right: with quality, with passion, with pride. Everything else comes after."
     },
     "quality.alt": {
-      "es": "Personal con cofia, cubrebocas y guantes seleccionando manzana en una línea de proceso",
-      "en": "Workers in hairnets, face masks and gloves sorting apples on a processing line"
+      "es": "Personal de Pico Largo con cofia y cubrebocas seleccionando manzana en la planta",
+      "en": "Pico Largo staff in hairnets and face masks sorting apples at the plant"
     },
     "quality.1t": {
       "es": "Inocuidad certificada",
@@ -426,6 +428,54 @@
     "cat.endLink": {
       "es": "Ver cortes y humedad",
       "en": "See cuts and moisture"
+    },
+    "clients.alt": {
+      "es": "Área de empaque de la planta, con tarimas de cajas de Picolargo",
+      "en": "Packing area at the plant, with pallets of Picolargo boxes"
+    },
+    "certs.title": {
+      "es": "Certificaciones vigentes",
+      "en": "Current certifications"
+    },
+    "certs.1": {
+      "es": "Inocuidad alimentaria",
+      "en": "Food safety"
+    },
+    "certs.2": {
+      "es": "Orgánico, Estados Unidos",
+      "en": "Organic, United States"
+    },
+    "certs.3": {
+      "es": "Orgánico, México",
+      "en": "Organic, Mexico"
+    },
+    "certs.4": {
+      "es": "Alimentos kosher",
+      "en": "Kosher food"
+    },
+    "certs.alt1": {
+      "es": "Logotipo de FSSC 22000",
+      "en": "FSSC 22000 logo"
+    },
+    "certs.alt2": {
+      "es": "Sello USDA Organic",
+      "en": "USDA Organic seal"
+    },
+    "certs.alt3": {
+      "es": "Sello Orgánico México, certificado por Agricert México",
+      "en": "Orgánico México seal, certified by Agricert México"
+    },
+    "certs.alt4": {
+      "es": "Sello kosher, una K dentro de un círculo",
+      "en": "Kosher seal, a K inside a circle"
+    },
+    "certs.note": {
+      "es": "Los sellos orgánicos y kosher corresponden a los productos certificados. Pide el certificado vigente con tu cotización.",
+      "en": "The organic and kosher seals apply to certified products. Ask for the current certificate with your quote."
+    },
+    "contact.social": {
+      "es": "Redes sociales",
+      "en": "Social media"
     }
   },
   "mensajes": {

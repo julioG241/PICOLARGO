@@ -49,7 +49,7 @@ function arte(tipo) {
 }
 
 // Revisa que no falte ningún dato ni aviso antes de generar
-for (const k of ['url', 'email', 'telefono', 'claveFormulario'])
+for (const k of ['url', 'email', 'telefono', 'facebook', 'instagram', 'claveFormulario'])
   if (!sitio[k]) throw new Error(`Falta "sitio.${k}" en textos.json`);
 if (!sitio.url.endsWith('/')) throw new Error('"sitio.url" debe terminar en /');
 const avisos = ['sending', 'ok', 'invalid', 'required', 'email', 'offline', 'err', 'mail', 'subject', 'quote', 'cut', 'open', 'close'];
@@ -64,7 +64,7 @@ for (const x of [...productos, ...catalogo.flatMap(c => c.productos)])
 
 // Carpeta de cada página
 const rutas = { inicio: { es: '', en: 'en/' }, catalogo: { es: 'catalogo/', en: 'en/catalog/' } };
-const PORTADA = { inicio: 'img/valle.jpg', catalogo: 'img/catalogo/portada.webp' };
+const PORTADA = { inicio: 'img/golden.jpg', catalogo: 'img/catalogo/portada.webp' };
 
 function pagina(nombre, lang) {
   const other = lang === 'es' ? 'en' : 'es', ruta = rutas[nombre][lang];
@@ -85,6 +85,7 @@ function pagina(nombre, lang) {
     otherHref: base + rutas[nombre][other] || './',
     locale: lang === 'es' ? 'es_MX' : 'en_US',
     langName: lang === 'es' ? 'Español' : 'Inglés',
+    redes: [['Facebook', sitio.facebook], ['Instagram', sitio.instagram]].map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${n}<span class="sr"> ${t('newtab')}</span></a>`).join(' '),
     clave: esc(sitio.claveFormulario), tel: sitio.telefono, email: sitio.email,
     mensajes: json(enCatalogo ? { open: mensajes[lang].open, close: mensajes[lang].close } : {
       ...mensajes[lang], emailTo: sitio.email,
@@ -93,7 +94,7 @@ function pagina(nombre, lang) {
     }),
     jsonld: enCatalogo ? '' : `<script type="application/ld+json">${json({
       '@context': 'https://schema.org', '@type': 'Organization', name: 'Pico Largo', legalName: 'Frutícola Pico Largo', url: sitio.url,
-      image: sitio.url + 'img/compartir.jpg', description: textos['meta.desc'][lang], email: sitio.email, telephone: sitio.telefono,
+      image: sitio.url + 'img/compartir.jpg', description: textos['meta.desc'][lang], email: sitio.email, telephone: sitio.telefono, sameAs: [sitio.facebook, sitio.instagram],
       address: { '@type': 'PostalAddress', streetAddress: 'Carretera Gran Visión, km 1.3', postalCode: '31680', addressLocality: 'Ciudad Guerrero', addressRegion: 'Chihuahua', addressCountry: 'MX' }
     })}</script>\n`,
     tarjetas: conTarjeta.map(x => `        <button class="tile tile--${x.tarjeta}${x.arte ? ' tile--' + x.arte : ''}" type="button" data-open="d-${x.id}" aria-haspopup="dialog">

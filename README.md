@@ -8,7 +8,7 @@ No edites ningún `index.html` de esas carpetas: se generan solos. Edita:
 
 | Archivo | Qué contiene |
 |---|---|
-| `src/textos.json` | Todos los textos en español e inglés, correo y teléfono |
+| `src/textos.json` | Todos los textos en español e inglés, correo, teléfono y redes sociales |
 | `src/productos.json` | Productos de la página de inicio: medidas, humedad y usos |
 | `src/catalogo.json` | Catálogo: categorías, productos, ingredientes, presentaciones y fotos |
 | `src/inicio.html`, `src/catalogo.html`, `src/partes/` | Estructura de las páginas; cabecera y pie compartidos |
@@ -39,7 +39,8 @@ Si el sitio cambia de dominio, actualiza `sitio.url` en `src/textos.json`.
 
 - Tipografías Inter y Caveat Brush: SIL Open Font License 1.1 (licencias en `fonts/`).
 - Ícono e ilustraciones: originales, hechos para este sitio.
-- Fotos: con permiso de uso, según confirmó el responsable del sitio en diciembre de 2026. Las de `img/catalogo/` vienen del catálogo y del sitio oficial de Pico Largo.
+- Fotos: con permiso de uso, según confirmó el responsable del sitio en diciembre de 2026. Vienen del catálogo y del sitio oficial de Pico Largo (picolargo.com); se retiraron las generadas con IA.
+- Sellos de `img/sellos/`: marcas de sus organismos certificadores, tomadas del sitio oficial y sin modificar. Quita el sello si un certificado vence.
 
 ## Calendario 2027 (Inglés III, proyecto final)
 

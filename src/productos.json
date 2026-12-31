@@ -1,9 +1,9 @@
 [
   {
     "id": "cubo-alta-humedad",
-    "foto": "img/cubos.jpg",
-    "ancho": 1068,
-    "alto": 637,
+    "foto": "img/cubo-granel.jpg",
+    "ancho": 1600,
+    "alto": 686,
     "tarjeta": "grande",
     "nombre": {
       "es": "Manzana en cubo, alta humedad",
@@ -78,9 +78,9 @@
   },
   {
     "id": "chips",
-    "foto": "img/chips.jpg",
-    "ancho": 1068,
-    "alto": 638,
+    "foto": "img/hojuela-granel.jpg",
+    "ancho": 800,
+    "alto": 600,
     "tarjeta": "media",
     "nombre": {
       "es": "Chips de manzana",
@@ -121,9 +121,9 @@
   },
   {
     "id": "aros",
-    "foto": "img/aros.jpg",
-    "ancho": 764,
-    "alto": 702,
+    "foto": "img/orejones.jpg",
+    "ancho": 840,
+    "alto": 630,
     "tarjeta": "media",
     "nombre": {
       "es": "Aros de manzana",
@@ -134,8 +134,8 @@
       "en": "The traditional orejón that started it all."
     },
     "alt": {
-      "es": "Aros de manzana deshidratada apilados",
-      "en": "A stack of dehydrated apple rings"
+      "es": "Aros de manzana deshidratada",
+      "en": "Dehydrated apple rings"
     },
     "desc": {
       "es": "Manzana Golden Delicious pelada, descorazonada y cortada en aros, de consistencia suave: el orejón tradicional con el que nació Pico Largo.",
