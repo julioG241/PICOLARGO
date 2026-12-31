@@ -39,7 +39,7 @@ Si el sitio cambia de dominio, actualiza `sitio.url` en `src/textos.json`.
 
 - Tipografías Inter y Caveat Brush: SIL Open Font License 1.1 (licencias en `fonts/`).
 - Ícono e ilustraciones: originales, hechos para este sitio.
-- Fotos de `img/catalogo/`: tomadas del catálogo y del sitio oficial de Pico Largo.
+- Fotos: con permiso de uso, según confirmó el responsable del sitio en diciembre de 2026. Las de `img/catalogo/` vienen del catálogo y del sitio oficial de Pico Largo.
 
 ## Calendario 2027 (Inglés III, proyecto final)
 
