@@ -104,12 +104,12 @@
       "en": "of shelf life, sealed in the original packaging and kept cool and dry"
     },
     "facts.3n": {
-      "es": "ISO 22000",
-      "en": "ISO 22000"
+      "es": "FSSC 22000",
+      "en": "FSSC 22000"
     },
     "facts.3t": {
-      "es": "certificación en inocuidad alimentaria (versión 2018)",
-      "en": "food safety certification (2018 version)"
+      "es": "certificación en inocuidad alimentaria",
+      "en": "food safety certification"
     },
     "products.title": {
       "es": "Una manzana. Muchas formas.",
@@ -212,8 +212,8 @@
       "en": "Certified food safety"
     },
     "quality.1p": {
-      "es": "Nos respalda la certificación ISO 22000:2018 en gestión de la inocuidad de los alimentos.",
-      "en": "We are backed by ISO 22000:2018 certification for food safety management."
+      "es": "Nos respalda la certificación FSSC 22000 en gestión de la inocuidad de los alimentos.",
+      "en": "We are backed by FSSC 22000 certification for food safety management."
     },
     "quality.2t": {
       "es": "Auditorías todo el año",
