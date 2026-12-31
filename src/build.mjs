@@ -1,17 +1,22 @@
-// Genera index.html (español) y en/index.html (inglés) a partir de:
-//   plantilla.html  estructura de la página
-//   textos.json     todos los textos en los dos idiomas y los datos de contacto
-//   productos.json  productos, medidas y humedad
+// Genera el inicio y el catálogo en español y en inglés a partir de:
+//   inicio.html, catalogo.html  estructura de cada página
+//   partes/                     cabecera y pie, compartidos
+//   textos.json                 todos los textos en los dos idiomas y los datos de contacto
+//   productos.json              productos de la portada, medidas y humedad
+//   catalogo.json               categorías, fotos y presentaciones del catálogo
 // Uso: node src/build.mjs
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const src = dirname(fileURLToPath(import.meta.url)), raiz = join(src, '..');
 const leer = f => readFileSync(join(src, f), 'utf8');
-const plantilla = leer('plantilla.html');
+// {{>nombre}} incluye partes/nombre.html
+const plantilla = f => leer(f).replace(/\{\{>(\w+)\}\}\n?/g, (_, n) => leer(`partes/${n}.html`));
+const plantillas = { inicio: plantilla('inicio.html'), catalogo: plantilla('catalogo.html') };
 const { sitio, textos, mensajes } = JSON.parse(leer('textos.json'));
 const productos = JSON.parse(leer('productos.json'));
+const catalogo = JSON.parse(leer('catalogo.json'));
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Evita que una medida como "12 × 9 × 6 mm" o "5 %" se parta en dos renglones
@@ -44,32 +49,53 @@ function arte(tipo) {
 }
 
 // Revisa que no falte ningún dato ni aviso antes de generar
-for (const k of ['url', 'email', 'telefono', 'catalogo', 'claveFormulario'])
+for (const k of ['url', 'email', 'telefono', 'claveFormulario'])
   if (!sitio[k]) throw new Error(`Falta "sitio.${k}" en textos.json`);
 if (!sitio.url.endsWith('/')) throw new Error('"sitio.url" debe terminar en /');
 const avisos = ['sending', 'ok', 'invalid', 'required', 'email', 'offline', 'err', 'mail', 'subject', 'quote', 'cut', 'open', 'close'];
 for (const l of ['es', 'en']) for (const k of avisos)
   if (!mensajes[l]?.[k]) throw new Error(`Falta el aviso "mensajes.${l}.${k}" en textos.json`);
 
-function pagina(lang) {
-  const base = lang === 'es' ? '' : '../', other = lang === 'es' ? 'en' : 'es';
+const ids = [...productos, ...catalogo.flatMap(c => c.productos)].map(x => x.id);
+const repetido = ids.find((x, i) => ids.indexOf(x) !== i);
+if (repetido) throw new Error(`El producto "${repetido}" está repetido`);
+for (const x of [...productos, ...catalogo.flatMap(c => c.productos)])
+  if (x.foto && !existsSync(join(raiz, x.foto))) throw new Error(`No existe la foto ${x.foto} del producto ${x.id}`);
+
+// Carpeta de cada página
+const rutas = { inicio: { es: '', en: 'en/' }, catalogo: { es: 'catalogo/', en: 'en/catalog/' } };
+const PORTADA = { inicio: 'img/valle.jpg', catalogo: 'img/catalogo/portada.webp' };
+
+function pagina(nombre, lang) {
+  const other = lang === 'es' ? 'en' : 'es', ruta = rutas[nombre][lang];
+  const base = '../'.repeat(ruta.split('/').length - 1), enCatalogo = nombre === 'catalogo';
+  const inicio = enCatalogo ? '../' : '';
   const t = k => { const v = textos[k]?.[lang]; if (!v) throw new Error(`Falta el texto "${k}" (${lang})`); return esc(v); };
   const p = (prod, k) => { const v = prod[k]?.[lang]; if (!v) throw new Error(`Falta "${k}" (${lang}) en el producto ${prod.id}`); return unir(esc(v)); };
-  const urlEs = sitio.url, urlEn = sitio.url + 'en/', url = lang === 'es' ? urlEs : urlEn;
+  const dato = (o, k, id) => { const v = o[k]?.[lang]; if (!v) throw new Error(`Falta "${k}" (${lang}) en "${id}" de catalogo.json`); return unir(esc(v)); };
+  const pedido = (c, x, l) => (c.cotizar?.[l] ?? '{}').replace('{}', x.nombre[l]);
+  const urlEs = sitio.url + rutas[nombre].es, urlEn = sitio.url + rutas[nombre].en, url = sitio.url + ruta;
   const conTarjeta = productos.filter(x => x.tarjeta), conTabla = productos.filter(x => !x.sinTabla);
 
   const valores = {
     lang, base, other, url, urlEs, urlEn,
-    otherHref: lang === 'es' ? 'en/' : '../',
+    titulo: t(enCatalogo ? 'cat.metaTitle' : 'meta.title'), descripcion: t(enCatalogo ? 'cat.metaDesc' : 'meta.desc'),
+    raizSitio: sitio.url, inicio, portada: PORTADA[nombre], portadaAncho: 1224, portadaAlto: 805,
+    hrefCatalogo: enCatalogo ? './' : lang === 'es' ? 'catalogo/' : 'catalog/', actual: enCatalogo ? ' aria-current="page"' : '',
+    otherHref: base + rutas[nombre][other] || './',
     locale: lang === 'es' ? 'es_MX' : 'en_US',
     langName: lang === 'es' ? 'Español' : 'Inglés',
-    catalogo: esc(sitio.catalogo), clave: esc(sitio.claveFormulario), tel: sitio.telefono, email: sitio.email,
-    mensajes: json({ ...mensajes[lang], emailTo: sitio.email }),
-    jsonld: json({
-      '@context': 'https://schema.org', '@type': 'Organization', name: 'Pico Largo', legalName: 'Frutícola Pico Largo', url: urlEs,
-      image: urlEs + 'img/compartir.jpg', description: textos['meta.desc'][lang], email: sitio.email, telephone: sitio.telefono,
-      address: { '@type': 'PostalAddress', streetAddress: 'Carretera Gran Visión, km 1.3', postalCode: '31680', addressLocality: 'Ciudad Guerrero', addressRegion: 'Chihuahua', addressCountry: 'MX' }
+    clave: esc(sitio.claveFormulario), tel: sitio.telefono, email: sitio.email,
+    mensajes: json(enCatalogo ? { open: mensajes[lang].open, close: mensajes[lang].close } : {
+      ...mensajes[lang], emailTo: sitio.email,
+      // id: [nombre que llega en el correo, nombre que se ve en la lista]
+      catalogo: Object.fromEntries(catalogo.flatMap(c => c.productos.map(x => [x.id, [`Catálogo: ${pedido(c, x, 'es')}`, pedido(c, x, lang)]])))
     }),
+    jsonld: enCatalogo ? '' : `<script type="application/ld+json">${json({
+      '@context': 'https://schema.org', '@type': 'Organization', name: 'Pico Largo', legalName: 'Frutícola Pico Largo', url: sitio.url,
+      image: sitio.url + 'img/compartir.jpg', description: textos['meta.desc'][lang], email: sitio.email, telephone: sitio.telefono,
+      address: { '@type': 'PostalAddress', streetAddress: 'Carretera Gran Visión, km 1.3', postalCode: '31680', addressLocality: 'Ciudad Guerrero', addressRegion: 'Chihuahua', addressCountry: 'MX' }
+    })}</script>\n`,
     tarjetas: conTarjeta.map(x => `        <button class="tile tile--${x.tarjeta}${x.arte ? ' tile--' + x.arte : ''}" type="button" data-open="d-${x.id}" aria-haspopup="dialog">
           <span class="tile__text"><span class="tile__name">${p(x, 'nombre')}</span><span class="tile__short">${p(x, 'corto')}</span><span class="tile__more">${t('products.more')}</span></span>
           ${x.foto ? `<img src="${base}${x.foto}" alt="${p(x, 'alt')}" width="${x.ancho}" height="${x.alto}" loading="lazy">` : arte(x.arte)}
@@ -85,19 +111,39 @@ function pagina(lang) {
     ${x.sinTabla ? '' : `<dl><div><dt>${t('compare.cut')}</dt><dd>${p(x, 'corte')}</dd></div><div><dt>${t('compare.moisture')}</dt><dd>${p(x, 'humedad')}</dd></div><div><dt>${t('compare.weight')}</dt><dd>${p(x, 'peso')}</dd></div><div><dt>${t('compare.use')}</dt><dd>${p(x, 'uso')}</dd></div></dl>
     <p class="hint">${t('modal.sulfite')}${x.extra ? ' ' + p(x, 'extra') : ''}</p>`}
     <a href="#contacto" class="btn btn--block" data-quote="${x.id}">${t('hero.cta')}</a>
+    ${x.verCatalogo ? `<p class="modal__more"><a class="link" href="${lang === 'es' ? 'catalogo/' : 'catalog/'}#mango">${t('products.catalog')}</a></p>` : ''}
   </div>
-</dialog>`).join('\n')
+</dialog>`).join('\n'),
+    categorias: catalogo.map(c => `      <li><a href="#${c.id}">${dato(c, 'nombre', c.id)}</a></li>`).join('\n'),
+    secciones: catalogo.map((c, i) => `  <section class="section catsec${i % 2 ? '' : ' section--warm'}" id="${c.id}">
+    <div class="wrap">
+      <div class="head">
+        <h2>${dato(c, 'nombre', c.id)}</h2>
+        <p>${dato(c, 'intro', c.id)}</p>
+      </div>
+      <ul class="cards cards--${c.productos.length}">
+${c.productos.map(x => `        <li class="card" id="${x.id}">
+          <div class="card__photo"><img src="${base}${x.foto}" alt="${dato(x, 'nombre', x.id)}" width="${x.ancho}" height="${x.alto}"${i ? ' loading="lazy"' : ''}></div>
+          <h3>${dato(x, 'nombre', x.id)}</h3>
+          ${x.detalle ? `<p>${dato(x, 'detalle', x.id)}</p>` : ''}
+          <p class="card__size">${dato(x, 'presentacion', x.id)}</p>
+          <a class="link" href="${inicio}?producto=${x.id}#contacto">${t('cat.quote')}<span class="sr">: ${esc(pedido(c, x, lang))}</span></a>
+        </li>`).join('\n')}
+      </ul>
+    </div>
+  </section>`).join('\n\n')
   };
 
-  const html = plantilla.replace(/\{\{(t:)?([\w.]+)\}\}/g, (_, esTexto, k) => {
+  const html = plantillas[nombre].replace(/\{\{(t:)?([\w.]+)\}\}/g, (_, esTexto, k) => {
     if (esTexto) return t(k);
     if (!(k in valores)) throw new Error(`La plantilla usa {{${k}}}, que no existe`);
     return valores[k];
   });
-  return html.replace(/[ \t]+$/gm, '').replace(/\n{3,}/g, '\n\n').replace('<!doctype html>', '<!doctype html>\n<!-- Archivo generado: edita src/ y ejecuta "node src/build.mjs" -->');
+  return html.replace(/[ \t]+$/gm, '').replace(/\n\n(?=\s*<(?:p class="card|a class="link"|\/div>))/g, '\n').replace(/\n{3,}/g, '\n\n').replace('<!doctype html>', '<!doctype html>\n<!-- Archivo generado: edita src/ y ejecuta "node src/build.mjs" -->');
 }
 
-mkdirSync(join(raiz, 'en'), { recursive: true });
-writeFileSync(join(raiz, 'index.html'), pagina('es'));
-writeFileSync(join(raiz, 'en', 'index.html'), pagina('en'));
-console.log('Listo: index.html y en/index.html');
+for (const [nombre, r] of Object.entries(rutas)) for (const lang of ['es', 'en']) {
+  mkdirSync(join(raiz, r[lang]), { recursive: true });
+  writeFileSync(join(raiz, r[lang], 'index.html'), pagina(nombre, lang));
+  console.log(`Listo: ${r[lang]}index.html`);
+}

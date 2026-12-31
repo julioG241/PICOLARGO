@@ -1,0 +1,676 @@
+[
+  {
+    "id": "manzana",
+    "nombre": {
+      "es": "Manzana",
+      "en": "Apple"
+    },
+    "intro": {
+      "es": "Nuestra especialidad desde hace más de 40 años.",
+      "en": "Our specialty for more than 40 years."
+    },
+    "productos": [
+      {
+        "id": "anillos-manzana",
+        "foto": "img/catalogo/anillos-manzana.webp",
+        "ancho": 900,
+        "alto": 527,
+        "nombre": {
+          "es": "Anillos de manzana",
+          "en": "Apple rings"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "hojuela-manzana",
+        "foto": "img/catalogo/hojuela-manzana.webp",
+        "ancho": 900,
+        "alto": 525,
+        "nombre": {
+          "es": "Hojuela de manzana",
+          "en": "Apple chips"
+        },
+        "presentacion": {
+          "es": "Bolsa de 250 g, o a granel",
+          "en": "250 g bag, or bulk"
+        }
+      },
+      {
+        "id": "cubo-manzana",
+        "foto": "img/catalogo/cubo-manzana.webp",
+        "ancho": 900,
+        "alto": 511,
+        "nombre": {
+          "es": "Manzana en cubo",
+          "en": "Diced apple"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "manzaritos",
+        "foto": "img/catalogo/manzaritos.webp",
+        "ancho": 900,
+        "alto": 630,
+        "nombre": {
+          "es": "Manzaritos",
+          "en": "Manzaritos"
+        },
+        "detalle": {
+          "es": "Hojuela de manzana deshidratada",
+          "en": "Dehydrated apple chips"
+        },
+        "presentacion": {
+          "es": "Paquetes de 15 g y 150 g",
+          "en": "15 g and 150 g packs"
+        }
+      },
+      {
+        "id": "polvo-manzana",
+        "foto": "img/catalogo/polvo-manzana.webp",
+        "ancho": 900,
+        "alto": 655,
+        "nombre": {
+          "es": "Polvo de manzana",
+          "en": "Apple powder"
+        },
+        "presentacion": {
+          "es": "Caja de 20 kg",
+          "en": "20 kg box"
+        }
+      },
+      {
+        "id": "churros-manzana",
+        "foto": "img/catalogo/churros-manzana.webp",
+        "ancho": 900,
+        "alto": 530,
+        "nombre": {
+          "es": "Churros de manzana",
+          "en": "Apple sticks"
+        },
+        "presentacion": {
+          "es": "En bolsa o a granel",
+          "en": "Bagged or bulk"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mango",
+    "nombre": {
+      "es": "Mango",
+      "en": "Mango"
+    },
+    "intro": {
+      "es": "Natural o con chile.",
+      "en": "Plain or with chili."
+    },
+    "productos": [
+      {
+        "id": "mango-lengueta",
+        "foto": "img/catalogo/mango-lengueta.webp",
+        "ancho": 900,
+        "alto": 613,
+        "nombre": {
+          "es": "Mango en lengüeta",
+          "en": "Mango slices"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "mango-lengueta-enchilado",
+        "foto": "img/catalogo/mango-lengueta-enchilado.webp",
+        "ancho": 900,
+        "alto": 582,
+        "nombre": {
+          "es": "Mango en lengüeta enchilado",
+          "en": "Mango slices with chili"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "chilimanguetas",
+        "foto": "img/catalogo/chilimanguetas.webp",
+        "ancho": 900,
+        "alto": 674,
+        "nombre": {
+          "es": "Chilimanguetas",
+          "en": "Chilimanguetas"
+        },
+        "detalle": {
+          "es": "Mango deshidratado con chile",
+          "en": "Dehydrated mango with chili"
+        },
+        "presentacion": {
+          "es": "Paquetes de 150 g y 900 g",
+          "en": "150 g and 900 g packs"
+        }
+      },
+      {
+        "id": "churros-mango",
+        "foto": "img/catalogo/churros-mango.webp",
+        "ancho": 900,
+        "alto": 486,
+        "nombre": {
+          "es": "Churros de mango",
+          "en": "Mango sticks"
+        },
+        "detalle": {
+          "es": "Mango molido en forma de varilla",
+          "en": "Ground mango shaped into sticks"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fresa",
+    "nombre": {
+      "es": "Fresa",
+      "en": "Strawberry"
+    },
+    "intro": {
+      "es": "Entera, natural o con chile.",
+      "en": "Whole, plain or with chili."
+    },
+    "productos": [
+      {
+        "id": "fresa-entera",
+        "foto": "img/catalogo/fresa-entera.webp",
+        "ancho": 900,
+        "alto": 593,
+        "nombre": {
+          "es": "Fresa entera",
+          "en": "Whole strawberries"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "fresa-enchilada",
+        "foto": "img/catalogo/fresa-enchilada.webp",
+        "ancho": 900,
+        "alto": 553,
+        "nombre": {
+          "es": "Fresa entera enchilada",
+          "en": "Whole strawberries with chili"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "chilifresa",
+        "foto": "img/catalogo/chilifresa.webp",
+        "ancho": 636,
+        "alto": 760,
+        "nombre": {
+          "es": "Chilifresa",
+          "en": "Chilifresa"
+        },
+        "detalle": {
+          "es": "Fresa deshidratada con chile",
+          "en": "Dehydrated strawberries with chili"
+        },
+        "presentacion": {
+          "es": "Paquete de 150 g",
+          "en": "150 g pack"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pina",
+    "nombre": {
+      "es": "Piña",
+      "en": "Pineapple"
+    },
+    "intro": {
+      "es": "En cubo, natural o con chile.",
+      "en": "Diced, plain or with chili."
+    },
+    "productos": [
+      {
+        "id": "pina-cubo",
+        "foto": "img/catalogo/pina-cubo.webp",
+        "ancho": 900,
+        "alto": 560,
+        "nombre": {
+          "es": "Piña en cubo",
+          "en": "Diced pineapple"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "pina-enchilada",
+        "foto": "img/catalogo/pina-enchilada.webp",
+        "ancho": 900,
+        "alto": 524,
+        "nombre": {
+          "es": "Piña en cubo enchilada",
+          "en": "Diced pineapple with chili"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "picopina",
+        "foto": "img/catalogo/picopina.webp",
+        "ancho": 635,
+        "alto": 760,
+        "nombre": {
+          "es": "Picopiña",
+          "en": "Picopiña"
+        },
+        "detalle": {
+          "es": "Piña deshidratada con chile",
+          "en": "Dehydrated pineapple with chili"
+        },
+        "presentacion": {
+          "es": "Paquete de 180 g",
+          "en": "180 g pack"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mezclas",
+    "nombre": {
+      "es": "Fruta mixta",
+      "en": "Fruit mixes"
+    },
+    "intro": {
+      "es": "Fruta seca combinada, con o sin cacahuate.",
+      "en": "Dried fruit blends, with or without peanuts."
+    },
+    "productos": [
+      {
+        "id": "fruta-mixta",
+        "foto": "img/catalogo/fruta-mixta.webp",
+        "ancho": 900,
+        "alto": 546,
+        "nombre": {
+          "es": "Fruta mixta",
+          "en": "Mixed fruit"
+        },
+        "detalle": {
+          "es": "Anillos de manzana, ciruela pasa, chabacano y dátil",
+          "en": "Apple rings, prunes, apricot and dates"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "fruti-mix",
+        "foto": "img/catalogo/fruti-mix.webp",
+        "ancho": 900,
+        "alto": 560,
+        "nombre": {
+          "es": "Fruti mix",
+          "en": "Fruti mix"
+        },
+        "detalle": {
+          "es": "Manzana, uva pasa, arándano y chabacano",
+          "en": "Apple, raisins, cranberries and apricot"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "fruti-mix-individual",
+        "foto": "img/catalogo/fruti-mix-individual.webp",
+        "ancho": 900,
+        "alto": 530,
+        "nombre": {
+          "es": "Fruti mix cacahuate individual",
+          "en": "Single-serve Fruti mix with peanuts"
+        },
+        "detalle": {
+          "es": "Manzana, uva pasa, arándano y cacahuate",
+          "en": "Apple, raisins, cranberries and peanuts"
+        },
+        "presentacion": {
+          "es": "Paquete de 45 g",
+          "en": "45 g pack"
+        }
+      },
+      {
+        "id": "fruti-mix-cacahuate",
+        "foto": "img/catalogo/fruti-mix-cacahuate.webp",
+        "ancho": 900,
+        "alto": 598,
+        "nombre": {
+          "es": "Fruti mix cacahuate",
+          "en": "Fruti mix with peanuts"
+        },
+        "detalle": {
+          "es": "Manzana, uva pasa, arándano y cacahuate",
+          "en": "Apple, raisins, cranberries and peanuts"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      },
+      {
+        "id": "fruti-mix-light",
+        "foto": "img/catalogo/fruti-mix-light.webp",
+        "ancho": 900,
+        "alto": 587,
+        "nombre": {
+          "es": "Fruti mix light",
+          "en": "Fruti mix light"
+        },
+        "detalle": {
+          "es": "Manzana, uva pasa, piña y arándano",
+          "en": "Apple, raisins, pineapple and cranberries"
+        },
+        "presentacion": {
+          "es": "Bolsa de 500 g y 1 kg, o a granel",
+          "en": "500 g and 1 kg bags, or bulk"
+        }
+      }
+    ]
+  },
+  {
+    "id": "chile",
+    "nombre": {
+      "es": "Chile",
+      "en": "Chili peppers"
+    },
+    "intro": {
+      "es": "Chipotle y jalapeño, en trozo o en polvo.",
+      "en": "Chipotle and jalapeño, in pieces or powder."
+    },
+    "productos": [
+      {
+        "id": "chile-chipotle",
+        "foto": "img/catalogo/chile-chipotle.webp",
+        "ancho": 900,
+        "alto": 702,
+        "nombre": {
+          "es": "Chile chipotle",
+          "en": "Chipotle pepper"
+        },
+        "presentacion": {
+          "es": "A granel, 10 kg aprox.",
+          "en": "Bulk, approx. 10 kg"
+        }
+      },
+      {
+        "id": "jalapeno-rojo",
+        "foto": "img/catalogo/jalapeno-rojo.webp",
+        "ancho": 900,
+        "alto": 682,
+        "nombre": {
+          "es": "Chile jalapeño rojo",
+          "en": "Red jalapeño pepper"
+        },
+        "presentacion": {
+          "es": "A granel",
+          "en": "Bulk"
+        }
+      },
+      {
+        "id": "jalapeno-rojo-cortado",
+        "foto": "img/catalogo/jalapeno-rojo-cortado.webp",
+        "ancho": 900,
+        "alto": 650,
+        "nombre": {
+          "es": "Chile jalapeño rojo cortado",
+          "en": "Cut red jalapeño pepper"
+        },
+        "presentacion": {
+          "es": "A granel, costal de 16 kg",
+          "en": "Bulk, 16 kg sack"
+        }
+      },
+      {
+        "id": "polvo-jalapeno",
+        "foto": "img/catalogo/polvo-jalapeno.webp",
+        "ancho": 900,
+        "alto": 693,
+        "nombre": {
+          "es": "Polvo de chile jalapeño verde",
+          "en": "Green jalapeño powder"
+        },
+        "presentacion": {
+          "es": "A granel, caja de 16.78 kg",
+          "en": "Bulk, 16.78 kg (37 lb) box"
+        }
+      }
+    ]
+  },
+  {
+    "id": "arreglos",
+    "nombre": {
+      "es": "Arreglos",
+      "en": "Assortments"
+    },
+    "intro": {
+      "es": "Fruta seca para regalar o compartir, en canasta o en cajas de madera hechas a mano por artesanos de la región.",
+      "en": "Dried fruit to give or share, in a basket or in wooden boxes handmade by local artisans."
+    },
+    "productos": [
+      {
+        "id": "arreglo-picolargo",
+        "foto": "img/catalogo/arreglo-picolargo.webp",
+        "ancho": 900,
+        "alto": 586,
+        "nombre": {
+          "es": "Picolargo",
+          "en": "Picolargo"
+        },
+        "detalle": {
+          "es": "Anillos de manzana, ciruela pasa, chabacano, kiwi y dátil",
+          "en": "Apple rings, prunes, apricot, kiwi and dates"
+        },
+        "presentacion": {
+          "es": "Caja de madera",
+          "en": "Wooden box"
+        }
+      },
+      {
+        "id": "arreglo-paquime",
+        "foto": "img/catalogo/arreglo-paquime.webp",
+        "ancho": 900,
+        "alto": 651,
+        "nombre": {
+          "es": "Paquimé",
+          "en": "Paquimé"
+        },
+        "detalle": {
+          "es": "Anillos de manzana, ciruela pasa, chabacano, kiwi y dátil",
+          "en": "Apple rings, prunes, apricot, kiwi and dates"
+        },
+        "presentacion": {
+          "es": "Caja de madera",
+          "en": "Wooden box"
+        }
+      },
+      {
+        "id": "arreglo-makawi",
+        "foto": "img/catalogo/arreglo-makawi.webp",
+        "ancho": 900,
+        "alto": 649,
+        "nombre": {
+          "es": "Makawi",
+          "en": "Makawi"
+        },
+        "detalle": {
+          "es": "Anillos de manzana, ciruela pasa, chabacano y kiwi",
+          "en": "Apple rings, prunes, apricot and kiwi"
+        },
+        "presentacion": {
+          "es": "Canasta",
+          "en": "Basket"
+        }
+      },
+      {
+        "id": "arreglo-guachochi",
+        "foto": "img/catalogo/arreglo-guachochi.webp",
+        "ancho": 900,
+        "alto": 573,
+        "nombre": {
+          "es": "Guachochi",
+          "en": "Guachochi"
+        },
+        "detalle": {
+          "es": "Anillos de manzana, ciruela pasa, chabacano, kiwi y dátil",
+          "en": "Apple rings, prunes, apricot, kiwi and dates"
+        },
+        "presentacion": {
+          "es": "Caja de madera",
+          "en": "Wooden box"
+        }
+      },
+      {
+        "id": "arreglo-papigochi",
+        "foto": "img/catalogo/arreglo-papigochi.webp",
+        "ancho": 900,
+        "alto": 592,
+        "nombre": {
+          "es": "Papigochi",
+          "en": "Papigochi"
+        },
+        "detalle": {
+          "es": "Anillos de manzana, ciruela pasa, chabacano, kiwi y dátil",
+          "en": "Apple rings, prunes, apricot, kiwi and dates"
+        },
+        "presentacion": {
+          "es": "Caja de madera",
+          "en": "Wooden box"
+        }
+      },
+      {
+        "id": "arreglo-tonachi",
+        "foto": "img/catalogo/arreglo-tonachi.webp",
+        "ancho": 900,
+        "alto": 552,
+        "nombre": {
+          "es": "Tónachi",
+          "en": "Tónachi"
+        },
+        "detalle": {
+          "es": "Anillos de manzana, ciruela pasa, chabacano, kiwi y dátil",
+          "en": "Apple rings, prunes, apricot, kiwi and dates"
+        },
+        "presentacion": {
+          "es": "Caja de madera",
+          "en": "Wooden box"
+        }
+      },
+      {
+        "id": "arreglo-makawi-enchilado",
+        "foto": "img/catalogo/arreglo-makawi-enchilado.webp",
+        "ancho": 830,
+        "alto": 760,
+        "nombre": {
+          "es": "Makawi enchilado",
+          "en": "Makawi with chili"
+        },
+        "detalle": {
+          "es": "Manzana, mango, fresa y piña",
+          "en": "Apple, mango, strawberry and pineapple"
+        },
+        "presentacion": {
+          "es": "Canasta",
+          "en": "Basket"
+        }
+      },
+      {
+        "id": "arreglo-napawika-enchilado",
+        "foto": "img/catalogo/arreglo-napawika-enchilado.webp",
+        "ancho": 900,
+        "alto": 680,
+        "nombre": {
+          "es": "Napawika enchilado",
+          "en": "Napawika with chili"
+        },
+        "detalle": {
+          "es": "Manzana, mango, fresa y piña",
+          "en": "Apple, mango, strawberry and pineapple"
+        },
+        "presentacion": {
+          "es": "Caja de madera",
+          "en": "Wooden box"
+        }
+      },
+      {
+        "id": "arreglo-napawika",
+        "foto": "img/catalogo/arreglo-napawika.webp",
+        "ancho": 900,
+        "alto": 747,
+        "nombre": {
+          "es": "Napawika",
+          "en": "Napawika"
+        },
+        "detalle": {
+          "es": "Manzana, ciruela pasa, chabacano, kiwi y dátil",
+          "en": "Apple, prunes, apricot, kiwi and dates"
+        },
+        "presentacion": {
+          "es": "Caja de madera",
+          "en": "Wooden box"
+        }
+      }
+    ],
+    "cotizar": {
+      "es": "Arreglo {}",
+      "en": "{} assortment"
+    }
+  },
+  {
+    "id": "vinagre",
+    "nombre": {
+      "es": "Vinagre",
+      "en": "Vinegar"
+    },
+    "intro": {
+      "es": "De la misma fruta con la que empezó todo.",
+      "en": "From the same fruit that started it all."
+    },
+    "productos": [
+      {
+        "id": "vinagre-manzana",
+        "foto": "img/catalogo/vinagre-manzana.webp",
+        "ancho": 186,
+        "alto": 760,
+        "nombre": {
+          "es": "Vinagre de manzana",
+          "en": "Apple cider vinegar"
+        },
+        "presentacion": {
+          "es": "Presentaciones de 1/2 L, 1 L y 20 L",
+          "en": "Available in 1/2 L, 1 L and 20 L"
+        }
+      }
+    ]
+  }
+]

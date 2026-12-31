@@ -4,7 +4,6 @@
     "email": "info@picolargo.com",
     "telefono": "+526355860222",
     "telefonoVisible": "635 586 0222",
-    "catalogo": "https://heyzine.com/flip-book/0006e0d46c.html",
     "claveFormulario": "b3ef60bd-ba55-4c06-aea1-d37a18807c4b"
   },
   "textos": {
@@ -379,6 +378,54 @@
     "modal.sulfite": {
       "es": "Natural o con bisulfito de sodio (sulfitos), que previene el oscurecimiento.",
       "en": "Available natural or with sodium bisulfite (a sulfite), which prevents browning."
+    },
+    "nav.catalog": {
+      "es": "Catálogo",
+      "en": "Catalog"
+    },
+    "cat.metaTitle": {
+      "es": "Catálogo · Pico Largo",
+      "en": "Catalog · Pico Largo"
+    },
+    "cat.metaDesc": {
+      "es": "Catálogo de Pico Largo: manzana, mango, fresa y piña deshidratados, mezclas de fruta, chile, arreglos y vinagre de manzana, con sus presentaciones.",
+      "en": "Pico Largo catalog: dehydrated apple, mango, strawberry and pineapple, fruit blends, chili peppers, assortments and apple cider vinegar, with available sizes."
+    },
+    "cat.title": {
+      "es": "Catálogo.",
+      "en": "Catalog."
+    },
+    "cat.sub": {
+      "es": "Manzana, mango, fresa, piña, chile y más. En bolsa, a granel o en arreglos para regalar.",
+      "en": "Apple, mango, strawberry, pineapple, chili peppers and more. Bagged, in bulk or in gift assortments."
+    },
+    "cat.print": {
+      "es": "Imprimir o guardar en PDF",
+      "en": "Print or save as PDF"
+    },
+    "cat.nav": {
+      "es": "Categorías",
+      "en": "Categories"
+    },
+    "cat.heroAlt": {
+      "es": "Arreglo Papigochi: caja de madera con hileras de ciruela pasa, chabacano, manzana y kiwi",
+      "en": "Papigochi assortment: a wooden box with rows of prunes, apricots, apple and kiwi"
+    },
+    "cat.quote": {
+      "es": "Cotizar",
+      "en": "Get a quote"
+    },
+    "cat.endTitle": {
+      "es": "¿Lo necesitas de otra forma?",
+      "en": "Need it another way?"
+    },
+    "cat.endText": {
+      "es": "También surtimos a la industria, con cortes y humedades a la medida.",
+      "en": "We also supply the food industry, with custom cuts and moisture levels."
+    },
+    "cat.endLink": {
+      "es": "Ver cortes y humedad",
+      "en": "See cuts and moisture"
     }
   },
   "mensajes": {

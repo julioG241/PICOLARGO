@@ -258,7 +258,7 @@
     }
   },
   {
-    "id": "otras-frutas",
+    "id": "otras-frutas", "verCatalogo": true,
     "tarjeta": "chica",
     "arte": "frutas",
     "sinTabla": true,

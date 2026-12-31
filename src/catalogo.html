@@ -1,0 +1,39 @@
+{{>cabecera}}
+<main id="main" tabindex="-1">
+  <section class="cathero" id="inicio">
+    <div class="wrap">
+      <h1>{{t:cat.title}}</h1>
+      <p>{{t:cat.sub}}</p>
+      <p class="cathero__pdf"><button class="link link--btn" type="button" id="imprimir">{{t:cat.print}}</button></p>
+      <img src="{{base}}{{portada}}" alt="{{t:cat.heroAlt}}" width="{{portadaAncho}}" height="{{portadaAlto}}" fetchpriority="high">
+    </div>
+  </section>
+
+  <nav class="catnav" id="categorias" aria-label="{{t:cat.nav}}">
+    <ul>
+{{categorias}}
+    </ul>
+  </nav>
+
+{{secciones}}
+
+  <p class="catprint wrap">{{t:contact.phone}}: {{t:contact.phoneIntl}} · {{t:contact.email}}: {{email}} · {{t:contact.addr1}}, {{t:contact.addr2}}</p>
+
+  <section class="name cataend" aria-labelledby="amedida">
+    <div class="wrap">
+      <h2 class="name__quote" id="amedida">{{t:cat.endTitle}}</h2>
+      <p>{{t:cat.endText}}</p>
+      <div class="actions">
+        <a class="btn btn--dark" href="{{inicio}}#contacto">{{t:hero.cta}}</a>
+        <a class="link link--ink" href="{{inicio}}#comparar">{{t:cat.endLink}}</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+{{>pie}}
+<script type="application/json" id="msg">{{mensajes}}</script>
+<script src="{{base}}script.js" onerror="document.documentElement.classList.remove('js')"></script>
+<script src="{{base}}catalogo.js"></script>
+</body>
+</html>

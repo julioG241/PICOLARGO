@@ -38,6 +38,7 @@
     <a href="#inicio" class="brand" aria-label="Pico Largo, inicio">Pico Largo</a>
     <nav class="nav__links" id="menu" aria-label="Principal">
       <a href="#productos">Productos</a>
+      <a href="catalogo/">Catálogo</a>
       <a href="#comparar">Comparar</a>
       <a href="#historia">Historia</a>
       <a href="#calidad">Calidad</a>
@@ -48,7 +49,6 @@
     <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
   </div>
 </header>
-
 <main id="main" tabindex="-1">
   <section class="hero" id="inicio">
     <div class="hero__text">
@@ -106,7 +106,7 @@
           <svg viewBox="0 0 300 180" aria-hidden="true" fill="currentColor"><path d="M22 122c-6-34 18-66 52-64 32 2 44 34 30 64-14 32-74 38-82 0Z"/><path d="M72 58c-2-16 8-28 30-30 0 18-10 30-30 30Z" opacity=".6"/><rect x="126" y="70" width="58" height="92" rx="29"/><path d="M155 74c-22-8-30-24-28-42 12 4 18 10 22 20-2-16 0-28 6-40 6 12 8 24 6 40 4-10 10-16 22-20 2 18-6 34-28 42Z" opacity=".6"/><path d="M244 162c-26-14-42-42-36-62 8-18 64-18 72 0 6 20-10 48-36 62Z"/><path d="M244 98c-14 0-24-6-28-16 10-4 18-2 24 4 0-8 2-14 8-18 2 8 2 12 0 18 6-6 14-8 24-4-4 10-14 16-28 16Z" opacity=".6"/><g fill="none" stroke="#1E1609" stroke-width="2.5" opacity=".55" stroke-linecap="round"><path d="M130 92l44 44M128 116l38 40M136 78l46 46M180 92l-44 44M182 116l-38 40M174 78l-46 46"/><path d="M226 112v5M244 112v5M262 112v5M235 126v5M253 126v5M244 140v5"/></g></svg>
         </button>
       </div>
-      <p class="after"><a class="link" href="https://heyzine.com/flip-book/0006e0d46c.html" target="_blank" rel="noopener">Ver el catálogo completo<span class="sr"> (se abre en otra pestaña)</span></a></p>
+      <p class="after"><a class="link" href="catalogo/">Ver el catálogo completo</a></p>
     </div>
   </section>
 
@@ -262,6 +262,7 @@
     <p>Manzana deshidratada desde el Valle de las Manzanas.</p>
     <nav aria-label="Pie de página">
       <a href="#productos">Productos</a>
+      <a href="catalogo/">Catálogo</a>
       <a href="#historia">Historia</a>
       <a href="#calidad">Calidad</a>
       <a href="#contacto">Contacto</a>
@@ -270,7 +271,6 @@
     <p class="footer__legal">© Pico Largo. Todos los derechos reservados.</p>
   </div>
 </footer>
-
 <dialog class="modal" id="d-cubo-alta-humedad" aria-labelledby="t-cubo-alta-humedad">
   <button class="modal__close" type="button" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   <img src="img/cubos.jpg" alt="" width="1068" height="637" loading="lazy">
@@ -345,10 +345,12 @@
     <p>También deshidratamos mango, fresa y piña, algunos enchilados, además de chile chipotle y jalapeño. Y elaboramos vinagre de manzana, mermeladas y arreglos de fruta seca en cajas de madera hechas a mano por artesanos de la región.</p>
 
     <a href="#contacto" class="btn btn--block" data-quote="otras-frutas">Solicitar cotización</a>
+    <p class="modal__more"><a class="link" href="catalogo/#mango">Ver el catálogo completo</a></p>
   </div>
 </dialog>
 
-<script type="application/json" id="msg">{"sending":"Enviando…","ok":"¡Gracias! Recibimos tu mensaje y te contactaremos pronto.","invalid":"Revisa los campos marcados.","required":"Este campo es obligatorio.","email":"Escribe un correo válido, por ejemplo nombre@empresa.com.","offline":"No hay conexión a internet. Tu mensaje sigue aquí: inténtalo de nuevo cuando te conectes.","err":"No se pudo enviar. Tu mensaje sigue aquí: inténtalo de nuevo o","mail":"envíalo por correo","subject":"Cotización Pico Largo","quote":"Hola, me interesa cotizar: ","open":"Abrir menú","close":"Cerrar menú","cut":"[Mensaje recortado: pega aquí el resto]","emailTo":"info@picolargo.com"}</script>
+<script type="application/json" id="msg">{"sending":"Enviando…","ok":"¡Gracias! Recibimos tu mensaje y te contactaremos pronto.","invalid":"Revisa los campos marcados.","required":"Este campo es obligatorio.","email":"Escribe un correo válido, por ejemplo nombre@empresa.com.","offline":"No hay conexión a internet. Tu mensaje sigue aquí: inténtalo de nuevo cuando te conectes.","err":"No se pudo enviar. Tu mensaje sigue aquí: inténtalo de nuevo o","mail":"envíalo por correo","subject":"Cotización Pico Largo","quote":"Hola, me interesa cotizar: ","open":"Abrir menú","close":"Cerrar menú","cut":"[Mensaje recortado: pega aquí el resto]","emailTo":"info@picolargo.com","catalogo":{"anillos-manzana":["Catálogo: Anillos de manzana","Anillos de manzana"],"hojuela-manzana":["Catálogo: Hojuela de manzana","Hojuela de manzana"],"cubo-manzana":["Catálogo: Manzana en cubo","Manzana en cubo"],"manzaritos":["Catálogo: Manzaritos","Manzaritos"],"polvo-manzana":["Catálogo: Polvo de manzana","Polvo de manzana"],"churros-manzana":["Catálogo: Churros de manzana","Churros de manzana"],"mango-lengueta":["Catálogo: Mango en lengüeta","Mango en lengüeta"],"mango-lengueta-enchilado":["Catálogo: Mango en lengüeta enchilado","Mango en lengüeta enchilado"],"chilimanguetas":["Catálogo: Chilimanguetas","Chilimanguetas"],"churros-mango":["Catálogo: Churros de mango","Churros de mango"],"fresa-entera":["Catálogo: Fresa entera","Fresa entera"],"fresa-enchilada":["Catálogo: Fresa entera enchilada","Fresa entera enchilada"],"chilifresa":["Catálogo: Chilifresa","Chilifresa"],"pina-cubo":["Catálogo: Piña en cubo","Piña en cubo"],"pina-enchilada":["Catálogo: Piña en cubo enchilada","Piña en cubo enchilada"],"picopina":["Catálogo: Picopiña","Picopiña"],"fruta-mixta":["Catálogo: Fruta mixta","Fruta mixta"],"fruti-mix":["Catálogo: Fruti mix","Fruti mix"],"fruti-mix-individual":["Catálogo: Fruti mix cacahuate individual","Fruti mix cacahuate individual"],"fruti-mix-cacahuate":["Catálogo: Fruti mix cacahuate","Fruti mix cacahuate"],"fruti-mix-light":["Catálogo: Fruti mix light","Fruti mix light"],"chile-chipotle":["Catálogo: Chile chipotle","Chile chipotle"],"jalapeno-rojo":["Catálogo: Chile jalapeño rojo","Chile jalapeño rojo"],"jalapeno-rojo-cortado":["Catálogo: Chile jalapeño rojo cortado","Chile jalapeño rojo cortado"],"polvo-jalapeno":["Catálogo: Polvo de chile jalapeño verde","Polvo de chile jalapeño verde"],"arreglo-picolargo":["Catálogo: Arreglo Picolargo","Arreglo Picolargo"],"arreglo-paquime":["Catálogo: Arreglo Paquimé","Arreglo Paquimé"],"arreglo-makawi":["Catálogo: Arreglo Makawi","Arreglo Makawi"],"arreglo-guachochi":["Catálogo: Arreglo Guachochi","Arreglo Guachochi"],"arreglo-papigochi":["Catálogo: Arreglo Papigochi","Arreglo Papigochi"],"arreglo-tonachi":["Catálogo: Arreglo Tónachi","Arreglo Tónachi"],"arreglo-makawi-enchilado":["Catálogo: Arreglo Makawi enchilado","Arreglo Makawi enchilado"],"arreglo-napawika-enchilado":["Catálogo: Arreglo Napawika enchilado","Arreglo Napawika enchilado"],"arreglo-napawika":["Catálogo: Arreglo Napawika","Arreglo Napawika"],"vinagre-manzana":["Catálogo: Vinagre de manzana","Vinagre de manzana"]}}</script>
 <script src="script.js" onerror="document.documentElement.classList.remove('js')"></script>
+<script src="formulario.js"></script>
 </body>
 </html>

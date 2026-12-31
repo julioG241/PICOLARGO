@@ -1,20 +1,29 @@
 # Pico Largo: sitio web
 
-Sitio de Pico Largo (manzana deshidratada, Cd. Guerrero, Chihuahua) en español (`/`) y en inglés (`/en/`).
+Sitio de Pico Largo (manzana deshidratada, Cd. Guerrero, Chihuahua) en español (`/`) y en inglés (`/en/`), con su catálogo (`/catalogo/` y `/en/catalog/`).
 
 ## Cambiar textos, productos o datos de contacto
 
-No edites `index.html` ni `en/index.html`: se generan solos. Edita:
+No edites ningún `index.html` de esas carpetas: se generan solos. Edita:
 
 | Archivo | Qué contiene |
 |---|---|
-| `src/textos.json` | Todos los textos en español e inglés, correo, teléfono y enlace del catálogo |
-| `src/productos.json` | Productos, medidas, humedad y usos |
-| `src/plantilla.html` | Estructura de la página |
-| `styles.css`, `script.js`, `img/`, `fonts/` | Diseño, comportamiento, fotos y tipografías |
+| `src/textos.json` | Todos los textos en español e inglés, correo y teléfono |
+| `src/productos.json` | Productos de la página de inicio: medidas, humedad y usos |
+| `src/catalogo.json` | Catálogo: categorías, productos, ingredientes, presentaciones y fotos |
+| `src/inicio.html`, `src/catalogo.html`, `src/partes/` | Estructura de las páginas; cabecera y pie compartidos |
+| `styles.css`, `script.js`, `formulario.js`, `catalogo.js`, `img/`, `fonts/` | Diseño, comportamiento, fotos y tipografías |
 
 Después ejecuta `node src/build.mjs` (no necesita instalar nada). Al publicar en `main`, GitHub también lo ejecuta.
 Si falta una traducción, el comando se detiene y dice cuál.
+
+### Agregar un producto al catálogo
+
+1. Guarda la foto (fondo blanco, unos 900 px de ancho) en `img/catalogo/`.
+2. En `src/catalogo.json` copia un producto de la misma categoría y cambia `id` (único, sin espacios ni acentos), `foto`, `ancho`, `alto`, `nombre` y `presentacion`. `detalle` es opcional.
+3. Ejecuta `node src/build.mjs`.
+
+Para tener el catálogo en PDF: botón **Imprimir o guardar en PDF** de la página.
 
 ## Formulario
 
@@ -30,6 +39,7 @@ Si el sitio cambia de dominio, actualiza `sitio.url` en `src/textos.json`.
 
 - Tipografías Inter y Caveat Brush: SIL Open Font License 1.1 (licencias en `fonts/`).
 - Ícono e ilustraciones: originales, hechos para este sitio.
+- Fotos de `img/catalogo/`: tomadas del catálogo y del sitio oficial de Pico Largo.
 
 ## Calendario 2027 (Inglés III, proyecto final)
 

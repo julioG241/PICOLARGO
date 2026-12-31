@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{titulo}}</title>
+<meta name="description" content="{{descripcion}}">
+<meta name="theme-color" content="#F3E3CB">
+<link rel="canonical" href="{{url}}">
+<link rel="alternate" hreflang="es" href="{{urlEs}}">
+<link rel="alternate" hreflang="en" href="{{urlEn}}">
+<link rel="alternate" hreflang="x-default" href="{{urlEs}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pico Largo">
+<meta property="og:locale" content="{{locale}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:title" content="{{titulo}}">
+<meta property="og:description" content="{{descripcion}}">
+<meta property="og:image" content="{{raizSitio}}img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{t:meta.ogalt}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{base}}img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{base}}img/icono-180.png">
+<link rel="preload" href="{{base}}fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{base}}{{portada}}" as="image">
+<link rel="stylesheet" href="{{base}}styles.css">
+<script>document.documentElement.classList.add('js')</script>
+{{jsonld}}</head>
+<body>
+<a class="skip" href="#main">{{t:skip}}</a>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="{{inicio}}#inicio" class="brand" aria-label="{{t:nav.home}}">Pico Largo</a>
+    <nav class="nav__links" id="menu" aria-label="{{t:nav.label}}">
+      <a href="{{inicio}}#productos">{{t:nav.products}}</a>
+      <a href="{{hrefCatalogo}}"{{actual}}>{{t:nav.catalog}}</a>
+      <a href="{{inicio}}#comparar">{{t:nav.compare}}</a>
+      <a href="{{inicio}}#historia">{{t:nav.story}}</a>
+      <a href="{{inicio}}#calidad">{{t:nav.quality}}</a>
+      <a href="{{inicio}}#contacto">{{t:nav.contact}}</a>
+    </nav>
+    <a class="nav__lang" id="lang" href="{{otherHref}}" hreflang="{{other}}" lang="{{other}}"><span class="tight">{{t:lang.short}}<span class="sr"> {{t:lang.other}}</span></span><span class="wide">{{t:lang.other}}</span></a>
+    <a class="btn btn--small" href="{{inicio}}#contacto">{{t:nav.quote}}</a>
+    <button class="burger" id="burger" type="button" aria-label="{{t:nav.open}}" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
