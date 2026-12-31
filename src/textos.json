@@ -1,0 +1,416 @@
+{
+  "sitio": {
+    "url": "https://juliog241.github.io/PICOLARGO/",
+    "email": "info@picolargo.com",
+    "telefono": "+526355860222",
+    "telefonoVisible": "635 586 0222",
+    "catalogo": "https://heyzine.com/flip-book/0006e0d46c.html",
+    "claveFormulario": "b3ef60bd-ba55-4c06-aea1-d37a18807c4b"
+  },
+  "textos": {
+    "meta.title": {
+      "es": "Pico Largo · Manzana deshidratada de Cd. Guerrero, Chihuahua",
+      "en": "Pico Largo · Dehydrated apple from Chihuahua, Mexico"
+    },
+    "meta.desc": {
+      "es": "Más de 40 años deshidratando manzana en Cd. Guerrero, Chihuahua. Cubos, chips, aros, granillo y polvo de manzana a granel, embolsados o a la medida.",
+      "en": "Over 40 years dehydrating apples in Ciudad Guerrero, Chihuahua, Mexico. Diced apple, chips, rings, granules and powder: bulk, bagged or made to order."
+    },
+    "meta.ogalt": {
+      "es": "Rodajas de manzana deshidratada",
+      "en": "Dehydrated apple slices"
+    },
+    "skip": {
+      "es": "Saltar al contenido",
+      "en": "Skip to content"
+    },
+    "nav.label": {
+      "es": "Principal",
+      "en": "Main"
+    },
+    "nav.home": {
+      "es": "Pico Largo, inicio",
+      "en": "Pico Largo, home"
+    },
+    "nav.open": {
+      "es": "Abrir menú",
+      "en": "Open menu"
+    },
+    "nav.products": {
+      "es": "Productos",
+      "en": "Products"
+    },
+    "nav.compare": {
+      "es": "Comparar",
+      "en": "Compare"
+    },
+    "nav.story": {
+      "es": "Historia",
+      "en": "Our story"
+    },
+    "nav.quality": {
+      "es": "Calidad",
+      "en": "Quality"
+    },
+    "nav.contact": {
+      "es": "Contacto",
+      "en": "Contact"
+    },
+    "nav.quote": {
+      "es": "Cotizar",
+      "en": "Get a quote"
+    },
+    "lang.other": {
+      "es": "English",
+      "en": "Español"
+    },
+    "lang.short": {
+      "es": "EN",
+      "en": "ES"
+    },
+    "hero.title": {
+      "es": "Expertos en deshidratación de manzana.",
+      "en": "Experts in apple dehydration."
+    },
+    "hero.sub": {
+      "es": "Desde el Valle de las Manzanas, en Cd. Guerrero, Chihuahua, para México y el mundo.",
+      "en": "From Mexico’s Apple Valley in Ciudad Guerrero, Chihuahua, to the world."
+    },
+    "hero.cta": {
+      "es": "Solicitar cotización",
+      "en": "Request a quote"
+    },
+    "hero.cta2": {
+      "es": "Ver productos",
+      "en": "See products"
+    },
+    "facts.label": {
+      "es": "Pico Largo en datos",
+      "en": "Pico Largo at a glance"
+    },
+    "facts.1n": {
+      "es": "40+",
+      "en": "40+"
+    },
+    "facts.1t": {
+      "es": "años deshidratando manzana",
+      "en": "years dehydrating apples"
+    },
+    "facts.2n": {
+      "es": "12 meses",
+      "en": "12 months"
+    },
+    "facts.2t": {
+      "es": "de vida de anaquel, en su empaque original sellado y en lugar seco y fresco",
+      "en": "of shelf life, sealed in the original packaging and kept cool and dry"
+    },
+    "facts.3n": {
+      "es": "ISO 22000",
+      "en": "ISO 22000"
+    },
+    "facts.3t": {
+      "es": "certificación en inocuidad alimentaria (versión 2018)",
+      "en": "food safety certification (2018 version)"
+    },
+    "products.title": {
+      "es": "Una manzana. Muchas formas.",
+      "en": "One apple. Many forms."
+    },
+    "products.lead": {
+      "es": "Alimentos sanos e inocuos, a granel, embolsados, envasados o hechos a la medida de tu empresa.",
+      "en": "Wholesome, safe food: in bulk, bagged, packaged or made to your company’s specifications."
+    },
+    "products.more": {
+      "es": "Ver detalles",
+      "en": "View details"
+    },
+    "products.catalog": {
+      "es": "Ver el catálogo completo",
+      "en": "View the full catalog"
+    },
+    "newtab": {
+      "es": "(se abre en otra pestaña)",
+      "en": "(opens in a new tab)"
+    },
+    "compare.title": {
+      "es": "Encuentra tu formato.",
+      "en": "Find your format."
+    },
+    "compare.lead": {
+      "es": "Compara corte, humedad y peso neto. ¿Necesitas otra medida? Cuéntanos y la revisamos contigo.",
+      "en": "Compare cut, moisture and net weight. Need a different size? Tell us and we’ll look into it with you."
+    },
+    "compare.product": {
+      "es": "Producto",
+      "en": "Product"
+    },
+    "compare.cut": {
+      "es": "Corte en fresco",
+      "en": "Fresh cut"
+    },
+    "compare.moisture": {
+      "es": "Humedad",
+      "en": "Moisture"
+    },
+    "compare.use": {
+      "es": "Ideal para",
+      "en": "Best for"
+    },
+    "compare.quote": {
+      "es": "Cotizar",
+      "en": "Get a quote"
+    },
+    "compare.note": {
+      "es": "El corte se mide en fresco, antes de deshidratar. Todos se ofrecen naturales o con bisulfito de sodio (sulfitos), que previene el oscurecimiento. Pide la ficha técnica vigente con tu cotización.",
+      "en": "Cuts are measured fresh, before dehydration. All products are available natural or with sodium bisulfite (a sulfite), which prevents browning. Ask for the current spec sheet with your quote."
+    },
+    "story.title": {
+      "es": "Todo empezó al sol, en una huerta.",
+      "en": "It all began in the sun, in an orchard."
+    },
+    "story.p1": {
+      "es": "Hace más de 40 años, en el corazón del Valle de las Manzanas, el Sr. Héctor González y González buscaba una forma de darle valor agregado a este fruto tan especial. Así comenzó a producir orejones de manzana, secados al sol afuera de su casa, en su huerta “Los Tascates”.",
+      "en": "More than 40 years ago, in the heart of the Apple Valley, Mr. Héctor González y González was looking for a way to add value to this very special fruit. He began making orejones, traditional dried apple rings, in the sun outside his home in his orchard, “Los Tascates.”"
+    },
+    "story.p2": {
+      "es": "Aquella idea sencilla y llena de dedicación creció hasta convertirse en lo que hoy es Pico Largo: una empresa con raíces profundas en la tradición y el esfuerzo.",
+      "en": "That simple idea, pursued with dedication, grew into what Pico Largo is today: a company deeply rooted in tradition and hard work."
+    },
+    "story.p3": {
+      "es": "Nos enorgullece ser parte de esta tierra y compartir con el mundo la riqueza de nuestro valle, con la misma dedicación con la que todo comenzó.",
+      "en": "We are proud to belong to this land and to share the richness of our valley with the world, with the same dedication we started with."
+    },
+    "story.alt": {
+      "es": "Aros de manzana deshidratada apilados, como los orejones tradicionales",
+      "en": "A stack of dehydrated apple rings, like traditional orejones"
+    },
+    "name.title": {
+      "es": "¿Por qué Pico Largo?",
+      "en": "Why “Pico Largo”?"
+    },
+    "name.quote": {
+      "es": "Papigochi, en lengua tarahumara, significa “lugar de pájaros pico largo”.",
+      "en": "In the Tarahumara language, Papigochi means “place of the long-beaked birds.”"
+    },
+    "name.text": {
+      "es": "Es también el nombre del río que recorre nuestro valle y nutre la tierra donde florecen nuestras manzanas.",
+      "en": "It is also the name of the river that runs through our valley and nourishes the land where our apple trees bloom. In Spanish, pico largo means “long beak.”"
+    },
+    "quality.title": {
+      "es": "La calidad nos viene de origen.",
+      "en": "Quality has been with us from the start."
+    },
+    "quality.p": {
+      "es": "Primero, hacer las cosas bien hechas: con calidad, con pasión, con orgullo. Luego, lo demás.",
+      "en": "First, do things right: with quality, with passion, with pride. Everything else comes after."
+    },
+    "quality.alt": {
+      "es": "Personal con cofia, cubrebocas y guantes seleccionando manzana en una línea de proceso",
+      "en": "Workers in hairnets, face masks and gloves sorting apples on a processing line"
+    },
+    "quality.1t": {
+      "es": "Inocuidad certificada",
+      "en": "Certified food safety"
+    },
+    "quality.1p": {
+      "es": "Nos respalda la certificación ISO 22000:2018 en gestión de la inocuidad de los alimentos.",
+      "en": "We are backed by ISO 22000:2018 certification for food safety management."
+    },
+    "quality.2t": {
+      "es": "Auditorías todo el año",
+      "en": "Audits all year round"
+    },
+    "quality.2p": {
+      "es": "Nos auditan nuestra casa certificadora y nuestros clientes, y también nos auditamos nosotros mismos.",
+      "en": "Our certification body and our customers audit us regularly, and we audit ourselves too."
+    },
+    "quality.3t": {
+      "es": "Mejora continua",
+      "en": "Continuous improvement"
+    },
+    "quality.3p": {
+      "es": "Siempre estamos invirtiendo en nuevos procedimientos y equipos de control de calidad.",
+      "en": "We are always investing in new quality control procedures and equipment."
+    },
+    "clients.title": {
+      "es": "¿A quién surtimos?",
+      "en": "Who we supply"
+    },
+    "clients.lead": {
+      "es": "Nos ajustamos a los requerimientos de cada cliente, también para programas alimenticios.",
+      "en": "We adapt to each customer’s requirements, including those of food assistance programs."
+    },
+    "clients.1": {
+      "es": "Industria alimenticia",
+      "en": "Food manufacturers"
+    },
+    "clients.2": {
+      "es": "Tiendas de conveniencia",
+      "en": "Convenience stores"
+    },
+    "clients.3": {
+      "es": "Distribuidores y comercializadoras",
+      "en": "Distributors and trading companies"
+    },
+    "clients.4": {
+      "es": "Instituciones de gobierno",
+      "en": "Government institutions"
+    },
+    "contact.title": {
+      "es": "Cuéntanos qué necesitas.",
+      "en": "Tell us what you need."
+    },
+    "contact.lead": {
+      "es": "Llena el formulario y te contactaremos a la brevedad. Si lo prefieres, llámanos o escríbenos.",
+      "en": "Fill out the form and we’ll get back to you shortly. If you prefer, call or email us."
+    },
+    "contact.phone": {
+      "es": "Teléfono",
+      "en": "Phone"
+    },
+    "contact.phoneIntl": {
+      "es": "635 586 0222",
+      "en": "+52 635 586 0222"
+    },
+    "contact.email": {
+      "es": "Correo",
+      "en": "Email"
+    },
+    "contact.hours": {
+      "es": "Horario",
+      "en": "Hours"
+    },
+    "contact.hours1": {
+      "es": "Lunes a viernes, 8:00 a 17:00",
+      "en": "Monday to Friday, 8 a.m. to 5 p.m."
+    },
+    "contact.hours2": {
+      "es": "Sábado, 8:00 a 12:00",
+      "en": "Saturday, 8 a.m. to noon"
+    },
+    "contact.loc": {
+      "es": "Dirección",
+      "en": "Address"
+    },
+    "contact.addr1": {
+      "es": "Carretera Gran Visión, km 1.3",
+      "en": "Carretera Gran Visión, km 1.3"
+    },
+    "contact.addr2": {
+      "es": "31680 Cd. Guerrero, Chihuahua, México",
+      "en": "31680 Ciudad Guerrero, Chihuahua, Mexico"
+    },
+    "contact.directions": {
+      "es": "Cómo llegar",
+      "en": "Get directions"
+    },
+    "contact.map": {
+      "es": "Mapa de Cd. Guerrero, Chihuahua",
+      "en": "Map of Ciudad Guerrero, Chihuahua"
+    },
+    "form.name": {
+      "es": "Nombre",
+      "en": "Name"
+    },
+    "form.company": {
+      "es": "Empresa",
+      "en": "Company"
+    },
+    "form.email": {
+      "es": "Correo electrónico",
+      "en": "Email"
+    },
+    "form.phone": {
+      "es": "Teléfono",
+      "en": "Phone"
+    },
+    "form.optional": {
+      "es": "opcional",
+      "en": "optional"
+    },
+    "form.product": {
+      "es": "Producto de interés",
+      "en": "Product of interest"
+    },
+    "form.opt0": {
+      "es": "Información general",
+      "en": "General information"
+    },
+    "form.optCustom": {
+      "es": "Producto a la medida",
+      "en": "Custom product"
+    },
+    "form.msg": {
+      "es": "Mensaje",
+      "en": "Message"
+    },
+    "form.msgHint": {
+      "es": "Cuéntanos la cantidad, la presentación y el destino, si ya los conoces.",
+      "en": "Include quantity, packaging and destination if you already know them."
+    },
+    "form.send": {
+      "es": "Enviar mensaje",
+      "en": "Send message"
+    },
+    "form.privacy": {
+      "es": "Usaremos tus datos solo para responder a tu mensaje. El envío se realiza a través de Web3Forms.",
+      "en": "We’ll use your details only to reply to your message. Messages are delivered through Web3Forms."
+    },
+    "modal.close": {
+      "es": "Cerrar",
+      "en": "Close"
+    },
+    "footer.nav": {
+      "es": "Pie de página",
+      "en": "Footer"
+    },
+    "footer.tag": {
+      "es": "Manzana deshidratada desde el Valle de las Manzanas.",
+      "en": "Dehydrated apple from Mexico’s Apple Valley."
+    },
+    "footer.rights": {
+      "es": "Todos los derechos reservados.",
+      "en": "All rights reserved."
+    },
+    "compare.weight": {
+      "es": "Peso neto",
+      "en": "Net weight"
+    },
+    "modal.sulfite": {
+      "es": "Natural o con bisulfito de sodio (sulfitos), que previene el oscurecimiento.",
+      "en": "Available natural or with sodium bisulfite (a sulfite), which prevents browning."
+    }
+  },
+  "mensajes": {
+    "es": {
+      "sending": "Enviando…",
+      "ok": "¡Gracias! Recibimos tu mensaje y te contactaremos pronto.",
+      "invalid": "Revisa los campos marcados.",
+      "required": "Este campo es obligatorio.",
+      "email": "Escribe un correo válido, por ejemplo nombre@empresa.com.",
+      "offline": "No hay conexión a internet. Tu mensaje sigue aquí: inténtalo de nuevo cuando te conectes.",
+      "err": "No se pudo enviar. Tu mensaje sigue aquí: inténtalo de nuevo o",
+      "mail": "envíalo por correo",
+      "subject": "Cotización Pico Largo",
+      "quote": "Hola, me interesa cotizar: ",
+      "open": "Abrir menú",
+      "close": "Cerrar menú",
+      "cut": "[Mensaje recortado: pega aquí el resto]"
+    },
+    "en": {
+      "sending": "Sending…",
+      "ok": "Thank you! We received your message and will contact you soon.",
+      "invalid": "Please check the highlighted fields.",
+      "required": "This field is required.",
+      "email": "Enter a valid email address, such as name@company.com.",
+      "offline": "You’re offline. Your message is still here: try again once you’re connected.",
+      "err": "We couldn’t send it. Your message is still here: try again or",
+      "mail": "send it by email",
+      "subject": "Pico Largo quote request",
+      "quote": "Hello, I would like a quote for: ",
+      "open": "Open menu",
+      "close": "Close menu",
+      "cut": "[Message shortened: paste the rest here]"
+    }
+  }
+}

@@ -1,180 +1,162 @@
-// Las respuestas del formulario llegan a eugenia.gonzalezgomez@udem.edu vía Web3Forms.
-// El correo de destino está ligado a la "access_key" del formulario en index.html.
-const FORM_URL = 'https://api.web3forms.com/submit';
-
-const EN = {
-  'skip': 'Skip to content',
-  'nav.story': 'Story', 'nav.products': 'Products', 'nav.clients': 'Clients', 'nav.quality': 'Quality', 'nav.contact': 'Contact',
-  'hero.pill': 'Over 40 years dehydrating for Mexico and the World.',
-  'hero.title': 'Experts in apple dehydration.',
-  'hero.sub': 'From the Apple Valley in Cd. Guerrero, Chihuahua, to Mexico and the World.',
-  'hero.cta': 'Discover our story', 'hero.cta2': 'Request a quote',
-  'story.title': 'Our Story',
-  'story.p1': 'More than 40 years ago, in the heart of the Apple Valley in Cd. Guerrero, Chihuahua, a dream was born, driven by love for our land and a passion for apples. Our founder, Mr. Héctor González y González, was looking for a way to add value to this special fruit, and so he began producing sun-dried apple slices outside his home, located in his orchard "Los Tascates".',
-  'story.p2': 'What began as a simple idea, full of dedication, became a company with deep roots in tradition and hard work. Over time, that small project grew and evolved into what Pico Largo is today: a place where we keep honoring the legacy of quality and passion that defines us.',
-  'story.quote': '"Our company\'s name reflects our bond with nature and our identity. The word Papigochi, in the Tarahumara language, means "Place of the Long-Beaked Birds", and it is also the name of the river that runs through our valley, nourishing the land where our apples bloom."',
-  'story.p3': 'Every product we make carries a story of effort, tradition and love for what we do. We are proud to be part of this land and to share the richness of our valley with the world, with the same dedication with which it all began.',
-  'story.years': 'Years of experience',
-  'products.pill': 'Specialists in dehydrated apple in all its forms',
-  'products.title': 'Pico Largo Products',
-  'products.lead': 'We produce natural, healthy and safe foods, guaranteeing quality and competitiveness. We offer bulk, bagged, packaged or custom products to meet our customers\' needs.',
-  'products.more': 'View details →', 'products.catalog': 'View full catalog',
-  'p.cubo.name': 'High-moisture apple cubes', 'p.chips.name': 'Apple chips', 'p.aros.name': 'Apple rings',
-  'clients.pill': 'Healthy, compliant, quality products',
-  'clients.title': 'We supply products for food programs',
-  'clients.lead': 'We meet all quality standards and adapt to our customers\' requirements. We supply:',
-  'clients.1': 'Food companies', 'clients.2': 'Convenience stores', 'clients.3': 'Distributors', 'clients.4': 'Trading companies',
-  'quality.pill': 'Certified quality', 'quality.title': 'Quality & Food Safety',
-  'quality.sub': 'Quality has been part of us since our origins',
-  'quality.p': 'First, do things right: with quality, passion and pride, and everything else follows. We use state-of-the-art technology and follow the highest food safety standards, backed by our ISO 22000:2018 certification.',
-  'quality.c1': 'ISO 22000:2018 certified', 'quality.c2': '100% natural products', 'quality.c3': 'Bulk or custom packaging',
-  'quality.cta': 'More about quality',
-  'contact.pill': 'Get in touch', 'contact.title': 'Contact',
-  'contact.lead': 'Fill out and send the form with your information and we will contact you shortly.',
-  'contact.loc': 'Location', 'contact.phone': 'Phone',
-  'form.name': 'Name', 'form.company': 'Company (optional)', 'form.companyPh': 'Company', 'form.email': 'Email', 'form.phone': 'Phone',
-  'form.product': 'Product of interest', 'form.opt0': 'General information', 'form.opt4': 'Custom product',
-  'form.msg': 'Message', 'form.send': 'Send message',
-  'footer.tag': 'Dehydrated apple from the Apple Valley, Cd. Guerrero, Chihuahua.',
-  'footer.rights': 'All rights reserved.',
-  'modal.cta': 'Request a quote'
-};
-
-const MSG = {
-  es: { sending: 'Enviando…', ok: '¡Gracias! Recibimos tu mensaje y te contactaremos pronto.', err: 'No se pudo enviar. Intenta de nuevo o escríbenos a info@picolargo.com.', invalid: 'Revisa los campos marcados.', quote: 'Hola, me interesa cotizar: ' },
-  en: { sending: 'Sending…', ok: 'Thank you! We received your message and will contact you soon.', err: 'Could not send. Please try again or email info@picolargo.com.', invalid: 'Please check the highlighted fields.', quote: 'Hello, I would like a quote for: ' }
-};
-
-const PRODUCTS = {
-  cubo: { img: 'img/cubos.jpg',
-    es: { name: 'Manzana en cubo alta humedad', desc: 'Cubos de manzana deshidratada con humedad intermedia y textura suave, que conservan el sabor natural de la fruta.', list: ['Ideal para panificación, cereales, yogurt y barras', 'Disponible a granel o en presentación personalizada', 'Tamaño de corte según requerimiento'] },
-    en: { name: 'High-moisture apple cubes', desc: 'Dehydrated apple cubes with intermediate moisture and a soft texture that keep the natural flavor of the fruit.', list: ['Ideal for bakery, cereals, yogurt and bars', 'Available in bulk or custom packaging', 'Cut size to your specification'] } },
-  chips: { img: 'img/chips.jpg',
-    es: { name: 'Chips de manzana', desc: 'Rodajas de manzana deshidratada, crujientes y naturales. Un snack saludable para toda la familia.', list: ['Snack saludable y natural', 'Ideal para programas alimenticios y tiendas', 'Embolsado, envasado o a granel'] },
-    en: { name: 'Apple chips', desc: 'Crunchy, natural dehydrated apple slices. A healthy snack for the whole family.', list: ['Healthy, natural snack', 'Ideal for food programs and retail', 'Bagged, packaged or bulk'] } },
-  aros: { img: 'img/aros.jpg',
-    es: { name: 'Aros de manzana', desc: 'Aros de manzana deshidratada, la presentación tradicional del orejón con la que todo comenzó.', list: ['Sabor tradicional del Valle de las Manzanas', 'Perfectos como snack o ingrediente', 'Presentaciones a granel o personalizadas'] },
-    en: { name: 'Apple rings', desc: 'Dehydrated apple rings, the traditional dried apple with which it all began.', list: ['Traditional Apple Valley flavor', 'Great as a snack or ingredient', 'Bulk or custom packaging'] } }
-};
-
-let lang = 'es';
+// Pico Largo. Los textos vienen de la página (#msg), generados desde src/textos.json.
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const MSG = JSON.parse($('#msg').textContent);
 
-// Save Spanish originals
-$$('[data-i18n]').forEach(el => el.dataset.es = el.textContent);
-$$('[data-i18n-ph]').forEach(el => el.dataset.esPh = el.placeholder);
-
-function setLang(l) {
-  lang = l;
-  document.documentElement.lang = l;
-  $('#langLabel').textContent = l.toUpperCase();
-  $$('[data-i18n]').forEach(el => {
-    const t = l === 'en' ? EN[el.dataset.i18n] : el.dataset.es;
-    if (t) el.textContent = t;
-  });
-  $$('[data-i18n-ph]').forEach(el => {
-    el.placeholder = l === 'en' ? (EN[el.dataset.i18nPh] || el.dataset.esPh) : el.dataset.esPh;
-  });
-  try { localStorage.setItem('lang', l); } catch (e) {}
-}
-$('#lang').addEventListener('click', () => setLang(lang === 'es' ? 'en' : 'es'));
-try {
-  const saved = localStorage.getItem('lang');
-  if (saved === 'en') setLang('en');
-} catch (e) {}
-
-// Nav: solid on scroll + mobile menu
-const nav = $('#nav'), burger = $('#burger'), menu = $('#menu');
-const onScroll = () => nav.classList.toggle('is-solid', scrollY > 40 || menu.classList.contains('open'));
-addEventListener('scroll', onScroll, { passive: true }); onScroll();
-function toggleMenu(open) {
-  menu.classList.toggle('open', open);
-  burger.setAttribute('aria-expanded', open);
-  onScroll();
-}
-burger.addEventListener('click', () => toggleMenu(!menu.classList.contains('open')));
-$$('a', menu).forEach(a => a.addEventListener('click', () => toggleMenu(false)));
-
-// Reveal on scroll
-const io = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-}), { threshold: .12 });
-$$('.reveal').forEach(el => io.observe(el));
-
-// Product modal
-const modal = $('#modal');
-let current = null;
-$$('[data-product]').forEach(card => card.addEventListener('click', () => {
-  current = card.dataset.product;
-  const p = PRODUCTS[current], d = p[lang];
-  $('#m-img').src = p.img; $('#m-img').alt = d.name;
-  $('#m-title').textContent = d.name;
-  $('#m-desc').textContent = d.desc;
-  $('#m-list').innerHTML = d.list.map(x => `<li>${x}</li>`).join('');
-  modal.showModal();
+// Cambio de idioma: conserva la sección que se está viendo
+const secciones = $$('main section[id]');
+$$('a[hreflang]').forEach(a => a.addEventListener('click', () => {
+  const actual = secciones.filter(s => s.getBoundingClientRect().top <= innerHeight / 2).pop();
+  a.hash = actual && actual.id !== 'inicio' ? actual.id : '';
+  guardar();
 }));
-$('#m-close').addEventListener('click', () => modal.close());
-modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
-$('#m-cta').addEventListener('click', () => {
-  modal.close();
-  const sel = $('#f-product');
-  sel.value = PRODUCTS[current].es.name;
-  const msg = $('#f-msg');
-  if (!msg.value) msg.value = MSG[lang].quote + PRODUCTS[current][lang].name + '.';
+
+// Menú móvil
+const nav = $('#nav'), burger = $('#burger'), menu = $('#menu');
+function abrirMenu(abierto) {
+  nav.classList.toggle('open', abierto);
+  document.documentElement.classList.toggle('menu-open', abierto);
+  burger.setAttribute('aria-expanded', abierto);
+  burger.setAttribute('aria-label', abierto ? MSG.close : MSG.open);
+  if (abierto) $('a', menu).focus();
+}
+burger.addEventListener('click', () => abrirMenu(!nav.classList.contains('open')));
+$$('a', nav).forEach(a => a.addEventListener('click', () => abrirMenu(false)));
+addEventListener('keydown', e => {
+  if (e.key === 'Escape' && nav.classList.contains('open')) { abrirMenu(false); burger.focus(); }
+});
+nav.addEventListener('focusout', e => {
+  if (e.relatedTarget && !nav.contains(e.relatedTarget)) abrirMenu(false);
+});
+matchMedia('(min-width:861px)').addEventListener('change', () => abrirMenu(false));
+
+// Aparición suave al bajar
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px' });
+  $$('.reveal').forEach(el => io.observe(el));
+} else $$('.reveal').forEach(el => el.classList.add('in'));
+
+// Detalle de producto
+$$('[data-open]').forEach(b => b.addEventListener('click', () => document.getElementById(b.dataset.open).showModal()));
+$$('dialog').forEach(d => {
+  $('[data-close]', d).addEventListener('click', () => d.close());
+  // Solo cierra si el clic empezó y terminó en el fondo (no al seleccionar texto)
+  let fondo = false;
+  d.addEventListener('pointerdown', e => { fondo = e.target === d; });
+  d.addEventListener('click', e => { if (fondo && e.target === d) d.close(); });
 });
 
-// Contact form
-const form = $('#form'), status = $('#status'), submit = $('#submit');
+// Cotizar un producto: lo elige en el formulario y propone el mensaje
+const form = $('#form'), estado = $('#status'), enviar = $('#submit');
+const producto = $('#f-product'), mensaje = $('#f-msg');
+let sugerido = '';
+form.noValidate = true; // sin JavaScript valida el navegador; con él, los avisos de abajo
+$$('[data-quote]').forEach(a => a.addEventListener('click', () => {
+  a.closest('dialog')?.close();
+  const op = $(`option[data-id="${a.dataset.quote}"]`, producto);
+  op.selected = true;
+  // Solo reemplaza el mensaje si está vacío o si lo escribió la página
+  if (!mensaje.value.trim() || mensaje.value === sugerido) {
+    mensaje.value = sugerido = MSG.quote + op.textContent + '.';
+    marcar(mensaje, '');
+  }
+  estado.textContent = '';
+}));
+
+// Si cambia el producto en la lista, el mensaje propuesto cambia también
+producto.addEventListener('change', () => {
+  if (!sugerido || mensaje.value !== sugerido) return;
+  const op = producto.selectedOptions[0];
+  mensaje.value = sugerido = op.dataset.id ? MSG.quote + op.textContent + '.' : '';
+});
+
+// Borrador: el mensaje sobrevive a un cambio de idioma o a un envío fallido (solo en esta pestaña)
+const campos = $$('.field input, .field select, .field textarea', form);
+function guardar() {
+  try {
+    sessionStorage.setItem('borrador', JSON.stringify({
+      ...Object.fromEntries(campos.map(c => [c.id, c.value])), sugerido: !!sugerido && mensaje.value === sugerido
+    }));
+  } catch { /* almacenamiento bloqueado */ }
+}
+function olvidar() { try { sessionStorage.removeItem('borrador'); } catch { /* idem */ } }
+try {
+  const b = JSON.parse(sessionStorage.getItem('borrador') || '{}');
+  campos.forEach(c => { if (b[c.id]) c.value = b[c.id]; });
+  // Si el mensaje lo propuso la página, se vuelve a escribir en el idioma actual
+  if (b.sugerido) mensaje.value = sugerido = MSG.quote + producto.selectedOptions[0].textContent + '.';
+} catch { /* borrador ilegible */ }
+
+// Validación
+function marcar(c, error) {
+  const e = document.getElementById('e-' + c.id.slice(2));
+  c.setAttribute('aria-invalid', error ? 'true' : 'false');
+  if (e) e.textContent = error;
+}
+// Quita espacios y caracteres invisibles que se cuelan al pegar
+const limpio = v => v.replace(/[\u200b-\u200d\u2060\ufeff]+$|^[\u200b-\u200d\u2060\ufeff]+/g, '').trim();
+const CORREO = /^[^\s@,;<>()"]+@([\p{L}\p{N}]([\p{L}\p{N}-]*[\p{L}\p{N}])?\.)+\p{L}[\p{L}\p{N}-]*[\p{L}\p{N}]$/u;
+function revisar(c) {
+  const v = limpio(c.value);
+  const error = !v ? MSG.required : c.type === 'email' && (!CORREO.test(v) || v.includes('..')) ? MSG.email : '';
+  marcar(c, error);
+  return !error;
+}
+const obligatorios = campos.filter(c => c.required);
+obligatorios.forEach(c => c.addEventListener('input', () => {
+  if (c.getAttribute('aria-invalid') !== 'true') return;
+  revisar(c);
+  if (!$('[aria-invalid=true]', form) && estado.textContent === MSG.invalid) avisar('', '');
+}));
+
+function avisar(clase, texto, enlace) {
+  estado.className = 'status ' + clase;
+  estado.textContent = texto;
+  if (enlace) {
+    const a = document.createElement('a');
+    a.href = enlace; a.textContent = MSG.mail;
+    estado.append(' ', a, '.');
+  }
+}
+let enviando = false;
+function correo() {
+  const cuerpo = campos.filter(c => c.value.trim())
+    .map(c => `${form.querySelector(`label[for="${c.id}"]`).firstChild.textContent.trim()}: ${c.id === 'f-product' ? c.selectedOptions[0].textContent : c.value.trim()}`).join('\n');
+  const letras = [...cuerpo], corto = letras.length > 1500 ? letras.slice(0, 1500).join('') + '…\n\n' + MSG.cut : cuerpo;
+  return `mailto:${MSG.emailTo}?subject=${encodeURIComponent(MSG.subject)}&body=${encodeURIComponent(corto)}`;
+}
+
 form.addEventListener('submit', async e => {
   e.preventDefault();
-  let ok = true;
-  $$('[required]', form).forEach(f => {
-    const bad = !f.value.trim() || (f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value));
-    f.closest('.field').classList.toggle('invalid', bad);
-    if (bad) ok = false;
-  });
-  if (!ok) { status.className = 'form__status err'; status.textContent = MSG[lang].invalid; return; }
+  if (enviando) return;
+  const malos = obligatorios.filter(c => !revisar(c));
+  if (malos.length) { avisar('err', MSG.invalid); malos[0].focus(); return; }
+  if (navigator.onLine === false) { avisar('err', MSG.offline); return; }
 
-  const data = Object.fromEntries(new FormData(form));
-  if (data.botcheck) return; // bot
-  delete data.botcheck;
-  data.replyto = data.Correo;
-  data.Idioma = lang.toUpperCase();
+  const datos = Object.fromEntries([...new FormData(form)].map(([k, v]) => [k, limpio(v)]));
+  if (datos.botcheck) return; // robot
+  datos.replyto = datos.Correo;
 
-  submit.disabled = true;
-  status.className = 'form__status'; status.textContent = MSG[lang].sending;
+  enviando = true; enviar.setAttribute('aria-disabled', 'true');
+  avisar('', MSG.sending);
+  const corte = new AbortController(), reloj = setTimeout(() => corte.abort(), 20000);
   try {
-    const r = await fetch(FORM_URL, {
-      method: 'POST',
+    const r = await fetch(form.action, {
+      method: 'POST', signal: corte.signal,
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(data)
+      body: JSON.stringify(datos)
     });
     const j = await r.json().catch(() => ({}));
     if (!r.ok || j.success !== true) throw new Error(j.message || r.status);
-    form.reset();
-    status.className = 'form__status ok'; status.textContent = MSG[lang].ok;
-  } catch (err) {
-    // Si el envío directo falla, se envía de forma tradicional a Web3Forms,
-    // que luego regresa a esta página.
-    status.className = 'form__status'; status.textContent = MSG[lang].sending;
-    const next = document.createElement('input');
-    next.type = 'hidden'; next.name = 'redirect';
-    next.value = location.origin + location.pathname + '?enviado=1#contacto';
-    form.appendChild(next);
-    form.action = FORM_URL;
-    form.method = 'POST';
-    HTMLFormElement.prototype.submit.call(form);
-    return;
+    form.reset(); sugerido = ''; olvidar();
+    avisar('ok', MSG.ok);
+  } catch {
+    guardar();
+    avisar('err', MSG.err, correo());
   } finally {
-    submit.disabled = false;
+    clearTimeout(reloj);
+    enviando = false; enviar.removeAttribute('aria-disabled');
   }
 });
-$$('input,textarea', form).forEach(f => f.addEventListener('input', () => f.closest('.field')?.classList.remove('invalid')));
-
-if (new URLSearchParams(location.search).has('enviado')) {
-  status.className = 'form__status ok'; status.textContent = MSG[lang].ok;
-  history.replaceState(null, '', location.pathname + '#contacto');
-}
-
-$('#year').textContent = new Date().getFullYear();

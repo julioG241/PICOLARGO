@@ -1,15 +1,37 @@
-# Pico Largo — sitio web
+# Pico Largo: sitio web
 
-Sitio de una sola página para Pico Largo (manzana deshidratada, Cd. Guerrero, Chihuahua).
+Sitio de Pico Largo (manzana deshidratada, Cd. Guerrero, Chihuahua) en español (`/`) y en inglés (`/en/`).
 
-- `index.html`, `styles.css`, `script.js`, carpeta `img/`
-- Idiomas: español / inglés (botón ES/EN)
-- Formulario: envía a **eugenia.gonzalezgomez@udem.edu** vía [Web3Forms](https://web3forms.com) (clave en `index.html`, campo `access_key`).
-  Para cambiar el correo, crea una nueva clave en web3forms.com con el correo nuevo y reemplaza `access_key`.
+## Cambiar textos, productos o datos de contacto
 
-## Publicar con GitHub Pages
-Settings → Pages → Source: *Deploy from a branch* → elige la rama y la carpeta `/ (root)` → Save.
+No edites `index.html` ni `en/index.html`: se generan solos. Edita:
 
-## Calendario 2027 (Inglés III · proyecto final)
-Página aparte en `calendar/index.html` → publicada en `/calendar/`.
+| Archivo | Qué contiene |
+|---|---|
+| `src/textos.json` | Todos los textos en español e inglés, correo, teléfono y enlace del catálogo |
+| `src/productos.json` | Productos, medidas, humedad y usos |
+| `src/plantilla.html` | Estructura de la página |
+| `styles.css`, `script.js`, `img/`, `fonts/` | Diseño, comportamiento, fotos y tipografías |
+
+Después ejecuta `node src/build.mjs` (no necesita instalar nada). Al publicar en `main`, GitHub también lo ejecuta.
+Si falta una traducción, el comando se detiene y dice cuál.
+
+## Formulario
+
+Envía los mensajes por [Web3Forms](https://web3forms.com) al correo ligado a la clave `claveFormulario` de `src/textos.json`.
+Para cambiar el correo de destino, crea una clave nueva en web3forms.com y reemplázala ahí.
+
+## Publicar
+
+Cada cambio en `main` se publica con GitHub Pages (`.github/workflows/pages.yml`).
+Si el sitio cambia de dominio, actualiza `sitio.url` en `src/textos.json`.
+
+## Licencias
+
+- Tipografías Inter y Caveat Brush: SIL Open Font License 1.1 (licencias en `fonts/`).
+- Ícono e ilustraciones: originales, hechos para este sitio.
+
+## Calendario 2027 (Inglés III, proyecto final)
+
+Página aparte en `calendar/index.html`, publicada en `/calendar/`.
 Para poner tu nombre y cumpleaños: botón **edit** en la página, o cambia `MY_NAME` y `MY_BIRTHDAY` al inicio del `<script>`.

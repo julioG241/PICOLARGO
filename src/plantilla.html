@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{t:meta.title}}</title>
+<meta name="description" content="{{t:meta.desc}}">
+<meta name="theme-color" content="#F3E3CB">
+<link rel="canonical" href="{{url}}">
+<link rel="alternate" hreflang="es" href="{{urlEs}}">
+<link rel="alternate" hreflang="en" href="{{urlEn}}">
+<link rel="alternate" hreflang="x-default" href="{{urlEs}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pico Largo">
+<meta property="og:locale" content="{{locale}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:title" content="{{t:meta.title}}">
+<meta property="og:description" content="{{t:meta.desc}}">
+<meta property="og:image" content="{{urlEs}}img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{t:meta.ogalt}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{base}}img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{base}}img/icono-180.png">
+<link rel="preload" href="{{base}}fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{base}}img/valle.jpg" as="image">
+<link rel="stylesheet" href="{{base}}styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{{jsonld}}</script>
+</head>
+<body>
+<a class="skip" href="#main">{{t:skip}}</a>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#inicio" class="brand" aria-label="{{t:nav.home}}">Pico Largo</a>
+    <nav class="nav__links" id="menu" aria-label="{{t:nav.label}}">
+      <a href="#productos">{{t:nav.products}}</a>
+      <a href="#comparar">{{t:nav.compare}}</a>
+      <a href="#historia">{{t:nav.story}}</a>
+      <a href="#calidad">{{t:nav.quality}}</a>
+      <a href="#contacto">{{t:nav.contact}}</a>
+    </nav>
+    <a class="nav__lang" id="lang" href="{{otherHref}}" hreflang="{{other}}" lang="{{other}}"><span class="tight">{{t:lang.short}}<span class="sr"> {{t:lang.other}}</span></span><span class="wide">{{t:lang.other}}</span></a>
+    <a class="btn btn--small" href="#contacto">{{t:nav.quote}}</a>
+    <button class="burger" id="burger" type="button" aria-label="{{t:nav.open}}" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero" id="inicio">
+    <div class="hero__text">
+      <h1>{{t:hero.title}}</h1>
+      <p>{{t:hero.sub}}</p>
+      <div class="actions">
+        <a href="#contacto" class="btn">{{t:hero.cta}}</a>
+        <a href="#productos" class="link link--ink">{{t:hero.cta2}}</a>
+      </div>
+    </div>
+    <div class="hero__photo" aria-hidden="true"></div>
+  </section>
+
+  <section class="facts" aria-label="{{t:facts.label}}">
+    <ul class="wrap">
+      <li><strong>{{t:facts.1n}}</strong><span>{{t:facts.1t}}</span></li>
+      <li><strong>{{t:facts.2n}}</strong><span>{{t:facts.2t}}</span></li>
+      <li><strong>{{t:facts.3n}}</strong><span>{{t:facts.3t}}</span></li>
+    </ul>
+  </section>
+
+  <section class="section section--warm" id="productos">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>{{t:products.title}}</h2>
+        <p>{{t:products.lead}}</p>
+      </div>
+      <div class="tiles">
+{{tarjetas}}
+      </div>
+      <p class="after"><a class="link" href="{{catalogo}}" target="_blank" rel="noopener">{{t:products.catalog}}<span class="sr"> {{t:newtab}}</span></a></p>
+    </div>
+  </section>
+
+  <section class="section" id="comparar">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>{{t:compare.title}}</h2>
+        <p>{{t:compare.lead}}</p>
+      </div>
+      <table class="table">
+        <thead><tr><th scope="col">{{t:compare.product}}</th><th scope="col">{{t:compare.cut}}</th><th scope="col">{{t:compare.moisture}}</th><th scope="col">{{t:compare.weight}}</th><th scope="col"><span class="sr">{{t:compare.quote}}</span></th></tr></thead>
+        <tbody>
+{{tabla}}
+        </tbody>
+      </table>
+      <p class="note">{{t:compare.note}}</p>
+    </div>
+  </section>
+
+  <section class="section section--warm" id="historia">
+    <div class="wrap story">
+      <div class="story__text reveal">
+        <h2>{{t:story.title}}</h2>
+        <p>{{t:story.p1}}</p>
+        <p>{{t:story.p2}}</p>
+        <p>{{t:story.p3}}</p>
+      </div>
+      <div class="story__photo reveal"><img src="{{base}}img/aros.jpg" alt="{{t:story.alt}}" width="764" height="702" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="name" aria-labelledby="nombre">
+    <div class="wrap reveal">
+      <h2 id="nombre">{{t:name.title}}</h2>
+      <blockquote class="name__quote">{{t:name.quote}}</blockquote>
+      <p>{{t:name.text}}</p>
+    </div>
+  </section>
+
+  <section class="section quality" id="calidad">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>{{t:quality.title}}</h2>
+        <p>{{t:quality.p}}</p>
+      </div>
+      <img class="quality__photo reveal" src="{{base}}img/planta.jpg" alt="{{t:quality.alt}}" width="1068" height="795" loading="lazy">
+      <div class="three">
+        <div><h3>{{t:quality.1t}}</h3><p>{{t:quality.1p}}</p></div>
+        <div><h3>{{t:quality.2t}}</h3><p>{{t:quality.2p}}</p></div>
+        <div><h3>{{t:quality.3t}}</h3><p>{{t:quality.3p}}</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="clientes">
+    <div class="wrap clients">
+      <div class="reveal">
+        <h2>{{t:clients.title}}</h2>
+        <p>{{t:clients.lead}}</p>
+      </div>
+      <ul class="clients__list reveal">
+        <li>{{t:clients.1}}</li>
+        <li>{{t:clients.2}}</li>
+        <li>{{t:clients.3}}</li>
+        <li>{{t:clients.4}}</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--warm" id="contacto">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2>{{t:contact.title}}</h2>
+        <p>{{t:contact.lead}}</p>
+      </div>
+      <div class="contact">
+        <form class="form" id="form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="{{clave}}">
+          <input type="hidden" name="subject" value="Nuevo mensaje desde el sitio web de Pico Largo">
+          <input type="hidden" name="from_name" value="Sitio web Pico Largo">
+          <input type="hidden" name="Idioma" value="{{langName}}">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" aria-hidden="true">
+          <div class="field">
+            <label for="f-name">{{t:form.name}}</label>
+            <input id="f-name" name="Nombre" type="text" autocomplete="name" maxlength="120" required aria-describedby="e-name">
+            <p class="error" id="e-name"></p>
+          </div>
+          <div class="field">
+            <label for="f-company">{{t:form.company}} <span>({{t:form.optional}})</span></label>
+            <input id="f-company" name="Empresa" type="text" autocomplete="organization" maxlength="120">
+          </div>
+          <div class="field">
+            <label for="f-email">{{t:form.email}}</label>
+            <input id="f-email" name="Correo" type="email" autocomplete="email" maxlength="200" required aria-describedby="e-email">
+            <p class="error" id="e-email"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone">{{t:form.phone}} <span>({{t:form.optional}})</span></label>
+            <input id="f-phone" name="Teléfono" type="tel" autocomplete="tel" maxlength="40">
+          </div>
+          <div class="field field--full">
+            <label for="f-product">{{t:form.product}}</label>
+            <select id="f-product" name="Producto de interés">
+              <option value="General">{{t:form.opt0}}</option>
+{{opciones}}
+              <option value="Producto a la medida">{{t:form.optCustom}}</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="f-msg">{{t:form.msg}}</label>
+            <textarea id="f-msg" name="Mensaje" rows="5" maxlength="4000" required aria-describedby="h-msg e-msg"></textarea>
+            <p class="hint" id="h-msg">{{t:form.msgHint}}</p>
+            <p class="error" id="e-msg"></p>
+          </div>
+          <div class="field--full">
+            <button class="btn btn--block" type="submit" id="submit">{{t:form.send}}</button>
+            <p class="status" id="status" role="status"></p>
+            <p class="hint">{{t:form.privacy}}</p>
+          </div>
+        </form>
+
+        <div class="info">
+          <div><h3>{{t:contact.phone}}</h3><p><a href="tel:{{tel}}">{{t:contact.phoneIntl}}</a></p></div>
+          <div><h3>{{t:contact.email}}</h3><p><a href="mailto:{{email}}">{{email}}</a></p></div>
+          <div><h3>{{t:contact.hours}}</h3><p>{{t:contact.hours1}}<br>{{t:contact.hours2}}</p></div>
+          <div><h3>{{t:contact.loc}}</h3><p>{{t:contact.addr1}}<br>{{t:contact.addr2}}</p>
+            <p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Frut%C3%ADcola%20Pico%20Largo%2C%20Carretera%20Gran%20Visi%C3%B3n%20km%201.3%2C%2031680%20Cd.%20Guerrero%2C%20Chihuahua" target="_blank" rel="noopener">{{t:contact.directions}}<span class="sr"> {{t:newtab}}</span></a></p></div>
+          <iframe title="{{t:contact.map}}" src="https://maps.google.com/maps?q=Ciudad%20Guerrero%2C%20Chihuahua%2C%20Mexico&amp;z=13&amp;hl={{lang}}&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <a href="#inicio" class="brand" aria-label="{{t:nav.home}}">Pico Largo</a>
+    <p>{{t:footer.tag}}</p>
+    <nav aria-label="{{t:footer.nav}}">
+      <a href="#productos">{{t:nav.products}}</a>
+      <a href="#historia">{{t:nav.story}}</a>
+      <a href="#calidad">{{t:nav.quality}}</a>
+      <a href="#contacto">{{t:nav.contact}}</a>
+      <a href="{{otherHref}}" hreflang="{{other}}" lang="{{other}}">{{t:lang.other}}</a>
+    </nav>
+    <p class="footer__legal">© Pico Largo. {{t:footer.rights}}</p>
+  </div>
+</footer>
+
+{{dialogos}}
+
+<script type="application/json" id="msg">{{mensajes}}</script>
+<script src="{{base}}script.js" onerror="document.documentElement.classList.remove('js')"></script>
+</body>
+</html>

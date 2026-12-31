@@ -1,0 +1,278 @@
+[
+  {
+    "id": "cubo-alta-humedad",
+    "foto": "img/cubos.jpg",
+    "ancho": 1068,
+    "alto": 637,
+    "tarjeta": "grande",
+    "nombre": {
+      "es": "Manzana en cubo, alta humedad",
+      "en": "Diced apple, high moisture"
+    },
+    "corto": {
+      "es": "Suave y lista para tu receta.",
+      "en": "Soft and ready for your recipe."
+    },
+    "alt": {
+      "es": "Cubos de manzana deshidratada",
+      "en": "Dehydrated apple cubes"
+    },
+    "desc": {
+      "es": "Cubos de manzana Golden Delicious sin cáscara, de textura suave. Se lavan, pelan, descorazonan y cortan; después se secan con calor y pasan por detector de metales.",
+      "en": "Soft cubes of peeled Golden Delicious apple. The fruit is washed, peeled, cored and cut, then heat-dried and passed through a metal detector."
+    },
+    "corte": {
+      "es": "6 × 6 mm, 9 × 9 mm o 12 × 9 × 6 mm",
+      "en": "6 × 6 mm, 9 × 9 mm or 12 × 9 × 6 mm"
+    },
+    "humedad": {
+      "es": "16 a 20 %",
+      "en": "16–20%"
+    },
+    "uso": {
+      "es": "Pastel de manzana, cereales, avena, barras, rellenos, tisanas, ensaladas y postres helados",
+      "en": "Apple pie, cereals, oat mixes, bars, fillings, fruit teas, salads and frozen desserts"
+    },
+    "peso": {
+      "es": "13.6 o 15 kg",
+      "en": "13.6 or 15 kg"
+    }
+  },
+  {
+    "id": "cubo-baja-humedad",
+    "nombre": {
+      "es": "Manzana en cubo, baja humedad",
+      "en": "Diced apple, low moisture"
+    },
+    "corte": {
+      "es": "6 × 6 mm o 12 × 9 × 6 mm",
+      "en": "6 × 6 mm or 12 × 9 × 6 mm"
+    },
+    "humedad": {
+      "es": "5 % máximo",
+      "en": "5% max."
+    },
+    "peso": {
+      "es": "12 kg",
+      "en": "12 kg"
+    }
+  },
+  {
+    "id": "cubo-con-cascara",
+    "nombre": {
+      "es": "Manzana en cubo con cáscara",
+      "en": "Diced apple, unpeeled"
+    },
+    "corte": {
+      "es": "6 × 6 mm, 9 × 9 mm, 12 × 9 × 6 mm o 9 × 9 × 12 mm",
+      "en": "6 × 6 mm, 9 × 9 mm, 12 × 9 × 6 mm or 9 × 9 × 12 mm"
+    },
+    "humedad": {
+      "es": "4 a 9 %",
+      "en": "4–9%"
+    },
+    "peso": {
+      "es": "12 kg",
+      "en": "12 kg"
+    }
+  },
+  {
+    "id": "chips",
+    "foto": "img/chips.jpg",
+    "ancho": 1068,
+    "alto": 638,
+    "tarjeta": "media",
+    "nombre": {
+      "es": "Chips de manzana",
+      "en": "Apple chips"
+    },
+    "corto": {
+      "es": "Rodajas crujientes, naturales o con chile.",
+      "en": "Crisp slices, plain or with chili."
+    },
+    "alt": {
+      "es": "Rodajas crujientes de manzana deshidratada",
+      "en": "Crisp slices of dehydrated apple"
+    },
+    "desc": {
+      "es": "Rodajas de manzana Golden Delicious, delgadas y crujientes. También las hacemos enchiladas, sazonadas con chile.",
+      "en": "Thin, crisp slices of Golden Delicious apple. We also make them seasoned with chili."
+    },
+    "corte": {
+      "es": "3/16 pulg. (4.8 mm)",
+      "en": "3/16 in (4.8 mm)"
+    },
+    "humedad": {
+      "es": "2 %",
+      "en": "2%"
+    },
+    "uso": {
+      "es": "Consumo directo, como botana",
+      "en": "Ready to eat as a snack"
+    },
+    "peso": {
+      "es": "5 kg",
+      "en": "5 kg"
+    },
+    "extra": {
+      "es": "Vida de anaquel de 12 meses; se mantienen crujientes 3 meses.",
+      "en": "Shelf life is 12 months; they stay crisp for 3 months."
+    }
+  },
+  {
+    "id": "aros",
+    "foto": "img/aros.jpg",
+    "ancho": 764,
+    "alto": 702,
+    "tarjeta": "media",
+    "nombre": {
+      "es": "Aros de manzana",
+      "en": "Apple rings"
+    },
+    "corto": {
+      "es": "El orejón tradicional con el que todo comenzó.",
+      "en": "The traditional orejón that started it all."
+    },
+    "alt": {
+      "es": "Aros de manzana deshidratada apilados",
+      "en": "A stack of dehydrated apple rings"
+    },
+    "desc": {
+      "es": "Manzana Golden Delicious pelada, descorazonada y cortada en aros, de consistencia suave: el orejón tradicional con el que nació Pico Largo.",
+      "en": "Golden Delicious apple, peeled, cored and cut into soft rings: the traditional orejón that Pico Largo was founded on."
+    },
+    "corte": {
+      "es": "1/2 pulg. (12.7 mm)",
+      "en": "1/2 in (12.7 mm)"
+    },
+    "humedad": {
+      "es": "Consultar",
+      "en": "On request"
+    },
+    "uso": {
+      "es": "Pasteles y pays, avena, yogurt, granola, ensaladas o como botana",
+      "en": "Cakes and pies, oatmeal, yogurt, granola, salads or snacking"
+    },
+    "peso": {
+      "es": "10 a 15 kg",
+      "en": "10–15 kg"
+    }
+  },
+  {
+    "id": "enchilada",
+    "tarjeta": "chica",
+    "arte": "chile",
+    "nombre": {
+      "es": "Manzana en cubo enchilada",
+      "en": "Diced apple with chili"
+    },
+    "corto": {
+      "es": "Dulce, ácida y picosita.",
+      "en": "Sweet, tart and a little spicy."
+    },
+    "desc": {
+      "es": "Manzana con cáscara, lavada, desinfectada, descorazonada y cortada en cubos irregulares. Una vez deshidratada, se sazona con chile.",
+      "en": "Unpeeled apple, washed, sanitized, cored and cut into irregular cubes. Once dehydrated, it is seasoned with chili."
+    },
+    "corte": {
+      "es": "9 × 9 mm",
+      "en": "9 × 9 mm"
+    },
+    "humedad": {
+      "es": "2 %",
+      "en": "2%"
+    },
+    "uso": {
+      "es": "Botana en bolsa individual o mezclas de fruta enchilada",
+      "en": "Single-serve snacks or chili fruit mixes"
+    },
+    "peso": {
+      "es": "12 kg",
+      "en": "12 kg"
+    }
+  },
+  {
+    "id": "granillo",
+    "tarjeta": "chica",
+    "arte": "granillo",
+    "nombre": {
+      "es": "Manzana en gránulo",
+      "en": "Apple granules"
+    },
+    "corto": {
+      "es": "Trocitos para mezclar.",
+      "en": "Small pieces for blending."
+    },
+    "desc": {
+      "es": "Manzana deshidratada en gránulo, pelada o con cáscara según lo que necesites.",
+      "en": "Granulated dehydrated apple, peeled or unpeeled depending on what you need."
+    },
+    "corte": {
+      "es": "5/16 × 1/4 × 1/2 pulg.",
+      "en": "5/16 × 1/4 × 1/2 in"
+    },
+    "humedad": {
+      "es": "5 a 9 %",
+      "en": "5–9%"
+    },
+    "uso": {
+      "es": "Cereales, galletas, rellenos, barras, granola y repostería",
+      "en": "Cereals, cookies, fillings, bars, granola and baked goods"
+    },
+    "peso": {
+      "es": "12 kg",
+      "en": "12 kg"
+    }
+  },
+  {
+    "id": "polvo",
+    "tarjeta": "chica",
+    "arte": "polvo",
+    "nombre": {
+      "es": "Manzana en polvo",
+      "en": "Apple powder"
+    },
+    "corto": {
+      "es": "Fino, con textura de harina.",
+      "en": "Fine, with a flour-like texture."
+    },
+    "desc": {
+      "es": "Manzana deshidratada y pulverizada a malla 20. Pasa por imanes y detectores de metales.",
+      "en": "Dehydrated apple milled to 20 mesh. It passes through magnets and metal detectors."
+    },
+    "corte": {
+      "es": "Malla 20",
+      "en": "20 mesh"
+    },
+    "humedad": {
+      "es": "2 %",
+      "en": "2%"
+    },
+    "uso": {
+      "es": "Cereales, galletas, mezclas para pastel, salsas y condimentos secos",
+      "en": "Cereals, cookies, cake mixes, sauces and dry seasonings"
+    },
+    "peso": {
+      "es": "20 kg",
+      "en": "20 kg"
+    }
+  },
+  {
+    "id": "otras-frutas",
+    "tarjeta": "chica",
+    "arte": "frutas",
+    "sinTabla": true,
+    "nombre": {
+      "es": "Más allá de la manzana",
+      "en": "Beyond apples"
+    },
+    "corto": {
+      "es": "Mango, fresa, piña, chile, vinagre y mermeladas.",
+      "en": "Mango, strawberry, pineapple, chili peppers, vinegar and jams."
+    },
+    "desc": {
+      "es": "También deshidratamos mango, fresa y piña, algunos enchilados, además de chile chipotle y jalapeño. Y elaboramos vinagre de manzana, mermeladas y arreglos de fruta seca en cajas de madera hechas a mano por artesanos de la región.",
+      "en": "We also dehydrate mango, strawberry and pineapple, some of them seasoned with chili, as well as chipotle and jalapeño peppers. And we make apple cider vinegar, jams and dried fruit assortments in wooden boxes handmade by local artisans."
+    }
+  }
+]
